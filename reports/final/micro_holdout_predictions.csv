@@ -1,0 +1,1212 @@
+role,metric,model,date,actual,predicted
+Both roles,llm_genai_pct,Naive (last value),2026-11-20,25.0,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-11-21,30.0,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-11-22,29.41,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-11-23,36.36,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-11-24,18.75,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-11-26,21.43,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-11-27,27.78,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-11-28,5.88,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-11-29,57.14,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-11-30,15.56,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-12-01,35.71,29.63
+Both roles,llm_genai_pct,Naive (last value),2026-12-02,12.0,29.63
+Both roles,llm_genai_pct,Historical mean,2026-11-20,25.0,24.83
+Both roles,llm_genai_pct,Historical mean,2026-11-21,30.0,24.83
+Both roles,llm_genai_pct,Historical mean,2026-11-22,29.41,24.83
+Both roles,llm_genai_pct,Historical mean,2026-11-23,36.36,24.83
+Both roles,llm_genai_pct,Historical mean,2026-11-24,18.75,24.83
+Both roles,llm_genai_pct,Historical mean,2026-11-26,21.43,24.83
+Both roles,llm_genai_pct,Historical mean,2026-11-27,27.78,24.83
+Both roles,llm_genai_pct,Historical mean,2026-11-28,5.88,24.83
+Both roles,llm_genai_pct,Historical mean,2026-11-29,57.14,24.83
+Both roles,llm_genai_pct,Historical mean,2026-11-30,15.56,24.83
+Both roles,llm_genai_pct,Historical mean,2026-12-01,35.71,24.83
+Both roles,llm_genai_pct,Historical mean,2026-12-02,12.0,24.83
+Both roles,llm_genai_pct,Moving average (7),2026-11-20,25.0,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-11-21,30.0,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-11-22,29.41,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-11-23,36.36,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-11-24,18.75,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-11-26,21.43,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-11-27,27.78,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-11-28,5.88,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-11-29,57.14,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-11-30,15.56,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-12-01,35.71,21.62
+Both roles,llm_genai_pct,Moving average (7),2026-12-02,12.0,21.62
+Both roles,llm_genai_pct,Linear trend,2026-11-20,25.0,20.83
+Both roles,llm_genai_pct,Linear trend,2026-11-21,30.0,20.39
+Both roles,llm_genai_pct,Linear trend,2026-11-22,29.41,19.94
+Both roles,llm_genai_pct,Linear trend,2026-11-23,36.36,19.5
+Both roles,llm_genai_pct,Linear trend,2026-11-24,18.75,19.06
+Both roles,llm_genai_pct,Linear trend,2026-11-26,21.43,18.61
+Both roles,llm_genai_pct,Linear trend,2026-11-27,27.78,18.17
+Both roles,llm_genai_pct,Linear trend,2026-11-28,5.88,17.72
+Both roles,llm_genai_pct,Linear trend,2026-11-29,57.14,17.28
+Both roles,llm_genai_pct,Linear trend,2026-11-30,15.56,16.84
+Both roles,llm_genai_pct,Linear trend,2026-12-01,35.71,16.39
+Both roles,llm_genai_pct,Linear trend,2026-12-02,12.0,15.95
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-20,25.0,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-21,30.0,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-22,29.41,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-23,36.36,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-24,18.75,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-26,21.43,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-27,27.78,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-28,5.88,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-29,57.14,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-11-30,15.56,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-12-01,35.71,24.83
+Both roles,llm_genai_pct,Simple exp. smoothing,2026-12-02,12.0,24.83
+Both roles,llm_genai_pct,Holt damped trend,2026-11-20,25.0,20.91
+Both roles,llm_genai_pct,Holt damped trend,2026-11-21,30.0,20.49
+Both roles,llm_genai_pct,Holt damped trend,2026-11-22,29.41,20.07
+Both roles,llm_genai_pct,Holt damped trend,2026-11-23,36.36,19.65
+Both roles,llm_genai_pct,Holt damped trend,2026-11-24,18.75,19.24
+Both roles,llm_genai_pct,Holt damped trend,2026-11-26,21.43,18.82
+Both roles,llm_genai_pct,Holt damped trend,2026-11-27,27.78,18.41
+Both roles,llm_genai_pct,Holt damped trend,2026-11-28,5.88,18.0
+Both roles,llm_genai_pct,Holt damped trend,2026-11-29,57.14,17.6
+Both roles,llm_genai_pct,Holt damped trend,2026-11-30,15.56,17.19
+Both roles,llm_genai_pct,Holt damped trend,2026-12-01,35.71,16.79
+Both roles,llm_genai_pct,Holt damped trend,2026-12-02,12.0,16.39
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-20,25.0,24.13
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-21,30.0,24.81
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-22,29.41,24.72
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-23,36.36,24.74
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-24,18.75,24.73
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-26,21.43,24.73
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-27,27.78,24.73
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-28,5.88,24.73
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-29,57.14,24.73
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-11-30,15.56,24.73
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-12-01,35.71,24.73
+Both roles,llm_genai_pct,"ARIMA(1,0,0)",2026-12-02,12.0,24.73
+Both roles,python_pct,Naive (last value),2026-11-20,67.86,37.04
+Both roles,python_pct,Naive (last value),2026-11-21,73.33,37.04
+Both roles,python_pct,Naive (last value),2026-11-22,58.82,37.04
+Both roles,python_pct,Naive (last value),2026-11-23,100.0,37.04
+Both roles,python_pct,Naive (last value),2026-11-24,50.0,37.04
+Both roles,python_pct,Naive (last value),2026-11-26,50.0,37.04
+Both roles,python_pct,Naive (last value),2026-11-27,16.67,37.04
+Both roles,python_pct,Naive (last value),2026-11-28,17.65,37.04
+Both roles,python_pct,Naive (last value),2026-11-29,71.43,37.04
+Both roles,python_pct,Naive (last value),2026-11-30,46.67,37.04
+Both roles,python_pct,Naive (last value),2026-12-01,50.0,37.04
+Both roles,python_pct,Naive (last value),2026-12-02,52.0,37.04
+Both roles,python_pct,Historical mean,2026-11-20,67.86,51.25
+Both roles,python_pct,Historical mean,2026-11-21,73.33,51.25
+Both roles,python_pct,Historical mean,2026-11-22,58.82,51.25
+Both roles,python_pct,Historical mean,2026-11-23,100.0,51.25
+Both roles,python_pct,Historical mean,2026-11-24,50.0,51.25
+Both roles,python_pct,Historical mean,2026-11-26,50.0,51.25
+Both roles,python_pct,Historical mean,2026-11-27,16.67,51.25
+Both roles,python_pct,Historical mean,2026-11-28,17.65,51.25
+Both roles,python_pct,Historical mean,2026-11-29,71.43,51.25
+Both roles,python_pct,Historical mean,2026-11-30,46.67,51.25
+Both roles,python_pct,Historical mean,2026-12-01,50.0,51.25
+Both roles,python_pct,Historical mean,2026-12-02,52.0,51.25
+Both roles,python_pct,Moving average (7),2026-11-20,67.86,47.76
+Both roles,python_pct,Moving average (7),2026-11-21,73.33,47.76
+Both roles,python_pct,Moving average (7),2026-11-22,58.82,47.76
+Both roles,python_pct,Moving average (7),2026-11-23,100.0,47.76
+Both roles,python_pct,Moving average (7),2026-11-24,50.0,47.76
+Both roles,python_pct,Moving average (7),2026-11-26,50.0,47.76
+Both roles,python_pct,Moving average (7),2026-11-27,16.67,47.76
+Both roles,python_pct,Moving average (7),2026-11-28,17.65,47.76
+Both roles,python_pct,Moving average (7),2026-11-29,71.43,47.76
+Both roles,python_pct,Moving average (7),2026-11-30,46.67,47.76
+Both roles,python_pct,Moving average (7),2026-12-01,50.0,47.76
+Both roles,python_pct,Moving average (7),2026-12-02,52.0,47.76
+Both roles,python_pct,Linear trend,2026-11-20,67.86,49.43
+Both roles,python_pct,Linear trend,2026-11-21,73.33,49.23
+Both roles,python_pct,Linear trend,2026-11-22,58.82,49.02
+Both roles,python_pct,Linear trend,2026-11-23,100.0,48.82
+Both roles,python_pct,Linear trend,2026-11-24,50.0,48.62
+Both roles,python_pct,Linear trend,2026-11-26,50.0,48.41
+Both roles,python_pct,Linear trend,2026-11-27,16.67,48.21
+Both roles,python_pct,Linear trend,2026-11-28,17.65,48.01
+Both roles,python_pct,Linear trend,2026-11-29,71.43,47.81
+Both roles,python_pct,Linear trend,2026-11-30,46.67,47.6
+Both roles,python_pct,Linear trend,2026-12-01,50.0,47.4
+Both roles,python_pct,Linear trend,2026-12-02,52.0,47.2
+Both roles,python_pct,Simple exp. smoothing,2026-11-20,67.86,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-11-21,73.33,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-11-22,58.82,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-11-23,100.0,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-11-24,50.0,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-11-26,50.0,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-11-27,16.67,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-11-28,17.65,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-11-29,71.43,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-11-30,46.67,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-12-01,50.0,51.25
+Both roles,python_pct,Simple exp. smoothing,2026-12-02,52.0,51.25
+Both roles,python_pct,Holt damped trend,2026-11-20,67.86,51.9
+Both roles,python_pct,Holt damped trend,2026-11-21,73.33,51.91
+Both roles,python_pct,Holt damped trend,2026-11-22,58.82,51.92
+Both roles,python_pct,Holt damped trend,2026-11-23,100.0,51.93
+Both roles,python_pct,Holt damped trend,2026-11-24,50.0,51.93
+Both roles,python_pct,Holt damped trend,2026-11-26,50.0,51.94
+Both roles,python_pct,Holt damped trend,2026-11-27,16.67,51.94
+Both roles,python_pct,Holt damped trend,2026-11-28,17.65,51.95
+Both roles,python_pct,Holt damped trend,2026-11-29,71.43,51.95
+Both roles,python_pct,Holt damped trend,2026-11-30,46.67,51.95
+Both roles,python_pct,Holt damped trend,2026-12-01,50.0,51.95
+Both roles,python_pct,Holt damped trend,2026-12-02,52.0,51.95
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-20,67.86,53.7
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-21,73.33,51.03
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-22,58.82,51.46
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-23,100.0,51.39
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-24,50.0,51.4
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-26,50.0,51.4
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-27,16.67,51.4
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-28,17.65,51.4
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-29,71.43,51.4
+Both roles,python_pct,"ARIMA(1,0,0)",2026-11-30,46.67,51.4
+Both roles,python_pct,"ARIMA(1,0,0)",2026-12-01,50.0,51.4
+Both roles,python_pct,"ARIMA(1,0,0)",2026-12-02,52.0,51.4
+Both roles,sql_pct,Naive (last value),2026-11-20,71.43,48.15
+Both roles,sql_pct,Naive (last value),2026-11-21,60.0,48.15
+Both roles,sql_pct,Naive (last value),2026-11-22,29.41,48.15
+Both roles,sql_pct,Naive (last value),2026-11-23,72.73,48.15
+Both roles,sql_pct,Naive (last value),2026-11-24,46.88,48.15
+Both roles,sql_pct,Naive (last value),2026-11-26,57.14,48.15
+Both roles,sql_pct,Naive (last value),2026-11-27,11.11,48.15
+Both roles,sql_pct,Naive (last value),2026-11-28,29.41,48.15
+Both roles,sql_pct,Naive (last value),2026-11-29,57.14,48.15
+Both roles,sql_pct,Naive (last value),2026-11-30,60.0,48.15
+Both roles,sql_pct,Naive (last value),2026-12-01,64.29,48.15
+Both roles,sql_pct,Naive (last value),2026-12-02,60.0,48.15
+Both roles,sql_pct,Historical mean,2026-11-20,71.43,48.74
+Both roles,sql_pct,Historical mean,2026-11-21,60.0,48.74
+Both roles,sql_pct,Historical mean,2026-11-22,29.41,48.74
+Both roles,sql_pct,Historical mean,2026-11-23,72.73,48.74
+Both roles,sql_pct,Historical mean,2026-11-24,46.88,48.74
+Both roles,sql_pct,Historical mean,2026-11-26,57.14,48.74
+Both roles,sql_pct,Historical mean,2026-11-27,11.11,48.74
+Both roles,sql_pct,Historical mean,2026-11-28,29.41,48.74
+Both roles,sql_pct,Historical mean,2026-11-29,57.14,48.74
+Both roles,sql_pct,Historical mean,2026-11-30,60.0,48.74
+Both roles,sql_pct,Historical mean,2026-12-01,64.29,48.74
+Both roles,sql_pct,Historical mean,2026-12-02,60.0,48.74
+Both roles,sql_pct,Moving average (7),2026-11-20,71.43,44.32
+Both roles,sql_pct,Moving average (7),2026-11-21,60.0,44.32
+Both roles,sql_pct,Moving average (7),2026-11-22,29.41,44.32
+Both roles,sql_pct,Moving average (7),2026-11-23,72.73,44.32
+Both roles,sql_pct,Moving average (7),2026-11-24,46.88,44.32
+Both roles,sql_pct,Moving average (7),2026-11-26,57.14,44.32
+Both roles,sql_pct,Moving average (7),2026-11-27,11.11,44.32
+Both roles,sql_pct,Moving average (7),2026-11-28,29.41,44.32
+Both roles,sql_pct,Moving average (7),2026-11-29,57.14,44.32
+Both roles,sql_pct,Moving average (7),2026-11-30,60.0,44.32
+Both roles,sql_pct,Moving average (7),2026-12-01,64.29,44.32
+Both roles,sql_pct,Moving average (7),2026-12-02,60.0,44.32
+Both roles,sql_pct,Linear trend,2026-11-20,71.43,43.81
+Both roles,sql_pct,Linear trend,2026-11-21,60.0,43.26
+Both roles,sql_pct,Linear trend,2026-11-22,29.41,42.71
+Both roles,sql_pct,Linear trend,2026-11-23,72.73,42.16
+Both roles,sql_pct,Linear trend,2026-11-24,46.88,41.62
+Both roles,sql_pct,Linear trend,2026-11-26,57.14,41.07
+Both roles,sql_pct,Linear trend,2026-11-27,11.11,40.52
+Both roles,sql_pct,Linear trend,2026-11-28,29.41,39.97
+Both roles,sql_pct,Linear trend,2026-11-29,57.14,39.42
+Both roles,sql_pct,Linear trend,2026-11-30,60.0,38.88
+Both roles,sql_pct,Linear trend,2026-12-01,64.29,38.33
+Both roles,sql_pct,Linear trend,2026-12-02,60.0,37.78
+Both roles,sql_pct,Simple exp. smoothing,2026-11-20,71.43,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-11-21,60.0,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-11-22,29.41,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-11-23,72.73,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-11-24,46.88,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-11-26,57.14,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-11-27,11.11,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-11-28,29.41,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-11-29,57.14,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-11-30,60.0,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-12-01,64.29,48.74
+Both roles,sql_pct,Simple exp. smoothing,2026-12-02,60.0,48.74
+Both roles,sql_pct,Holt damped trend,2026-11-20,71.43,43.93
+Both roles,sql_pct,Holt damped trend,2026-11-21,60.0,43.42
+Both roles,sql_pct,Holt damped trend,2026-11-22,29.41,42.9
+Both roles,sql_pct,Holt damped trend,2026-11-23,72.73,42.39
+Both roles,sql_pct,Holt damped trend,2026-11-24,46.88,41.88
+Both roles,sql_pct,Holt damped trend,2026-11-26,57.14,41.37
+Both roles,sql_pct,Holt damped trend,2026-11-27,11.11,40.87
+Both roles,sql_pct,Holt damped trend,2026-11-28,29.41,40.37
+Both roles,sql_pct,Holt damped trend,2026-11-29,57.14,39.87
+Both roles,sql_pct,Holt damped trend,2026-11-30,60.0,39.37
+Both roles,sql_pct,Holt damped trend,2026-12-01,64.29,38.87
+Both roles,sql_pct,Holt damped trend,2026-12-02,60.0,38.38
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-20,71.43,48.73
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-21,60.0,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-22,29.41,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-23,72.73,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-24,46.88,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-26,57.14,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-27,11.11,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-28,29.41,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-29,57.14,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-11-30,60.0,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-12-01,64.29,48.71
+Both roles,sql_pct,"ARIMA(1,0,0)",2026-12-02,60.0,48.71
+Both roles,remote_pct,Naive (last value),2026-11-20,14.29,3.7
+Both roles,remote_pct,Naive (last value),2026-11-21,10.0,3.7
+Both roles,remote_pct,Naive (last value),2026-11-22,41.18,3.7
+Both roles,remote_pct,Naive (last value),2026-11-23,18.18,3.7
+Both roles,remote_pct,Naive (last value),2026-11-24,9.38,3.7
+Both roles,remote_pct,Naive (last value),2026-11-26,14.29,3.7
+Both roles,remote_pct,Naive (last value),2026-11-27,0.0,3.7
+Both roles,remote_pct,Naive (last value),2026-11-28,5.88,3.7
+Both roles,remote_pct,Naive (last value),2026-11-29,14.29,3.7
+Both roles,remote_pct,Naive (last value),2026-11-30,17.78,3.7
+Both roles,remote_pct,Naive (last value),2026-12-01,3.57,3.7
+Both roles,remote_pct,Naive (last value),2026-12-02,8.0,3.7
+Both roles,remote_pct,Historical mean,2026-11-20,14.29,9.56
+Both roles,remote_pct,Historical mean,2026-11-21,10.0,9.56
+Both roles,remote_pct,Historical mean,2026-11-22,41.18,9.56
+Both roles,remote_pct,Historical mean,2026-11-23,18.18,9.56
+Both roles,remote_pct,Historical mean,2026-11-24,9.38,9.56
+Both roles,remote_pct,Historical mean,2026-11-26,14.29,9.56
+Both roles,remote_pct,Historical mean,2026-11-27,0.0,9.56
+Both roles,remote_pct,Historical mean,2026-11-28,5.88,9.56
+Both roles,remote_pct,Historical mean,2026-11-29,14.29,9.56
+Both roles,remote_pct,Historical mean,2026-11-30,17.78,9.56
+Both roles,remote_pct,Historical mean,2026-12-01,3.57,9.56
+Both roles,remote_pct,Historical mean,2026-12-02,8.0,9.56
+Both roles,remote_pct,Moving average (7),2026-11-20,14.29,10.43
+Both roles,remote_pct,Moving average (7),2026-11-21,10.0,10.43
+Both roles,remote_pct,Moving average (7),2026-11-22,41.18,10.43
+Both roles,remote_pct,Moving average (7),2026-11-23,18.18,10.43
+Both roles,remote_pct,Moving average (7),2026-11-24,9.38,10.43
+Both roles,remote_pct,Moving average (7),2026-11-26,14.29,10.43
+Both roles,remote_pct,Moving average (7),2026-11-27,0.0,10.43
+Both roles,remote_pct,Moving average (7),2026-11-28,5.88,10.43
+Both roles,remote_pct,Moving average (7),2026-11-29,14.29,10.43
+Both roles,remote_pct,Moving average (7),2026-11-30,17.78,10.43
+Both roles,remote_pct,Moving average (7),2026-12-01,3.57,10.43
+Both roles,remote_pct,Moving average (7),2026-12-02,8.0,10.43
+Both roles,remote_pct,Linear trend,2026-11-20,14.29,10.64
+Both roles,remote_pct,Linear trend,2026-11-21,10.0,10.76
+Both roles,remote_pct,Linear trend,2026-11-22,41.18,10.88
+Both roles,remote_pct,Linear trend,2026-11-23,18.18,11.0
+Both roles,remote_pct,Linear trend,2026-11-24,9.38,11.12
+Both roles,remote_pct,Linear trend,2026-11-26,14.29,11.24
+Both roles,remote_pct,Linear trend,2026-11-27,0.0,11.36
+Both roles,remote_pct,Linear trend,2026-11-28,5.88,11.48
+Both roles,remote_pct,Linear trend,2026-11-29,14.29,11.6
+Both roles,remote_pct,Linear trend,2026-11-30,17.78,11.72
+Both roles,remote_pct,Linear trend,2026-12-01,3.57,11.84
+Both roles,remote_pct,Linear trend,2026-12-02,8.0,11.95
+Both roles,remote_pct,Simple exp. smoothing,2026-11-20,14.29,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-11-21,10.0,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-11-22,41.18,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-11-23,18.18,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-11-24,9.38,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-11-26,14.29,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-11-27,0.0,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-11-28,5.88,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-11-29,14.29,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-11-30,17.78,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-12-01,3.57,9.56
+Both roles,remote_pct,Simple exp. smoothing,2026-12-02,8.0,9.56
+Both roles,remote_pct,Holt damped trend,2026-11-20,14.29,10.55
+Both roles,remote_pct,Holt damped trend,2026-11-21,10.0,10.63
+Both roles,remote_pct,Holt damped trend,2026-11-22,41.18,10.72
+Both roles,remote_pct,Holt damped trend,2026-11-23,18.18,10.8
+Both roles,remote_pct,Holt damped trend,2026-11-24,9.38,10.89
+Both roles,remote_pct,Holt damped trend,2026-11-26,14.29,10.96
+Both roles,remote_pct,Holt damped trend,2026-11-27,0.0,11.04
+Both roles,remote_pct,Holt damped trend,2026-11-28,5.88,11.11
+Both roles,remote_pct,Holt damped trend,2026-11-29,14.29,11.18
+Both roles,remote_pct,Holt damped trend,2026-11-30,17.78,11.25
+Both roles,remote_pct,Holt damped trend,2026-12-01,3.57,11.32
+Both roles,remote_pct,Holt damped trend,2026-12-02,8.0,11.39
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-20,14.29,9.6
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-21,10.0,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-22,41.18,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-23,18.18,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-24,9.38,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-26,14.29,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-27,0.0,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-28,5.88,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-29,14.29,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-11-30,17.78,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-12-01,3.57,9.56
+Both roles,remote_pct,"ARIMA(1,0,0)",2026-12-02,8.0,9.56
+Both roles,median_salary,Naive (last value),2026-11-20,139800.0,128300.0
+Both roles,median_salary,Naive (last value),2026-11-21,100900.0,128300.0
+Both roles,median_salary,Naive (last value),2026-11-22,156000.0,128300.0
+Both roles,median_salary,Naive (last value),2026-11-23,199500.0,128300.0
+Both roles,median_salary,Naive (last value),2026-11-24,83037.7,128300.0
+Both roles,median_salary,Naive (last value),2026-11-26,125145.0,128300.0
+Both roles,median_salary,Naive (last value),2026-11-27,119117.0,128300.0
+Both roles,median_salary,Naive (last value),2026-11-28,147500.0,128300.0
+Both roles,median_salary,Naive (last value),2026-11-29,132360.0,128300.0
+Both roles,median_salary,Naive (last value),2026-11-30,125000.0,128300.0
+Both roles,median_salary,Naive (last value),2026-12-01,126900.0,128300.0
+Both roles,median_salary,Naive (last value),2026-12-02,122500.0,128300.0
+Both roles,median_salary,Historical mean,2026-11-20,139800.0,126125.68
+Both roles,median_salary,Historical mean,2026-11-21,100900.0,126125.68
+Both roles,median_salary,Historical mean,2026-11-22,156000.0,126125.68
+Both roles,median_salary,Historical mean,2026-11-23,199500.0,126125.68
+Both roles,median_salary,Historical mean,2026-11-24,83037.7,126125.68
+Both roles,median_salary,Historical mean,2026-11-26,125145.0,126125.68
+Both roles,median_salary,Historical mean,2026-11-27,119117.0,126125.68
+Both roles,median_salary,Historical mean,2026-11-28,147500.0,126125.68
+Both roles,median_salary,Historical mean,2026-11-29,132360.0,126125.68
+Both roles,median_salary,Historical mean,2026-11-30,125000.0,126125.68
+Both roles,median_salary,Historical mean,2026-12-01,126900.0,126125.68
+Both roles,median_salary,Historical mean,2026-12-02,122500.0,126125.68
+Both roles,median_salary,Moving average (7),2026-11-20,139800.0,129349.25
+Both roles,median_salary,Moving average (7),2026-11-21,100900.0,129349.25
+Both roles,median_salary,Moving average (7),2026-11-22,156000.0,129349.25
+Both roles,median_salary,Moving average (7),2026-11-23,199500.0,129349.25
+Both roles,median_salary,Moving average (7),2026-11-24,83037.7,129349.25
+Both roles,median_salary,Moving average (7),2026-11-26,125145.0,129349.25
+Both roles,median_salary,Moving average (7),2026-11-27,119117.0,129349.25
+Both roles,median_salary,Moving average (7),2026-11-28,147500.0,129349.25
+Both roles,median_salary,Moving average (7),2026-11-29,132360.0,129349.25
+Both roles,median_salary,Moving average (7),2026-11-30,125000.0,129349.25
+Both roles,median_salary,Moving average (7),2026-12-01,126900.0,129349.25
+Both roles,median_salary,Moving average (7),2026-12-02,122500.0,129349.25
+Both roles,median_salary,Linear trend,2026-11-20,139800.0,130729.9
+Both roles,median_salary,Linear trend,2026-11-21,100900.0,131241.48
+Both roles,median_salary,Linear trend,2026-11-22,156000.0,131753.06
+Both roles,median_salary,Linear trend,2026-11-23,199500.0,132264.64
+Both roles,median_salary,Linear trend,2026-11-24,83037.7,132776.22
+Both roles,median_salary,Linear trend,2026-11-26,125145.0,133287.8
+Both roles,median_salary,Linear trend,2026-11-27,119117.0,133799.38
+Both roles,median_salary,Linear trend,2026-11-28,147500.0,134310.96
+Both roles,median_salary,Linear trend,2026-11-29,132360.0,134822.54
+Both roles,median_salary,Linear trend,2026-11-30,125000.0,135334.12
+Both roles,median_salary,Linear trend,2026-12-01,126900.0,135845.7
+Both roles,median_salary,Linear trend,2026-12-02,122500.0,136357.28
+Both roles,median_salary,Simple exp. smoothing,2026-11-20,139800.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-11-21,100900.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-11-22,156000.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-11-23,199500.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-11-24,83037.7,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-11-26,125145.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-11-27,119117.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-11-28,147500.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-11-29,132360.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-11-30,125000.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-12-01,126900.0,126125.9
+Both roles,median_salary,Simple exp. smoothing,2026-12-02,122500.0,126125.9
+Both roles,median_salary,Holt damped trend,2026-11-20,139800.0,129820.46
+Both roles,median_salary,Holt damped trend,2026-11-21,100900.0,130044.23
+Both roles,median_salary,Holt damped trend,2026-11-22,156000.0,130249.59
+Both roles,median_salary,Holt damped trend,2026-11-23,199500.0,130438.04
+Both roles,median_salary,Holt damped trend,2026-11-24,83037.7,130610.97
+Both roles,median_salary,Holt damped trend,2026-11-26,125145.0,130769.68
+Both roles,median_salary,Holt damped trend,2026-11-27,119117.0,130915.32
+Both roles,median_salary,Holt damped trend,2026-11-28,147500.0,131048.97
+Both roles,median_salary,Holt damped trend,2026-11-29,132360.0,131171.62
+Both roles,median_salary,Holt damped trend,2026-11-30,125000.0,131284.17
+Both roles,median_salary,Holt damped trend,2026-12-01,126900.0,131387.46
+Both roles,median_salary,Holt damped trend,2026-12-02,122500.0,131482.25
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-20,139800.0,125459.41
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-21,100900.0,126329.84
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-22,156000.0,126063.12
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-23,199500.0,126144.85
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-24,83037.7,126119.8
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-26,125145.0,126127.48
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-27,119117.0,126125.12
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-28,147500.0,126125.85
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-29,132360.0,126125.62
+Both roles,median_salary,"ARIMA(1,0,0)",2026-11-30,125000.0,126125.69
+Both roles,median_salary,"ARIMA(1,0,0)",2026-12-01,126900.0,126125.67
+Both roles,median_salary,"ARIMA(1,0,0)",2026-12-02,122500.0,126125.68
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-20,33.33,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-21,53.33,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-22,50.0,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-23,36.36,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-24,33.33,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-26,23.08,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-27,50.0,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-28,33.33,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-29,100.0,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-11-30,31.25,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-12-01,69.23,46.15
+Data Scientist,llm_genai_pct,Naive (last value),2026-12-02,25.0,46.15
+Data Scientist,llm_genai_pct,Historical mean,2026-11-20,33.33,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-11-21,53.33,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-11-22,50.0,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-11-23,36.36,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-11-24,33.33,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-11-26,23.08,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-11-27,50.0,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-11-28,33.33,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-11-29,100.0,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-11-30,31.25,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-12-01,69.23,46.67
+Data Scientist,llm_genai_pct,Historical mean,2026-12-02,25.0,46.67
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-20,33.33,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-21,53.33,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-22,50.0,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-23,36.36,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-24,33.33,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-26,23.08,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-27,50.0,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-28,33.33,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-29,100.0,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-11-30,31.25,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-12-01,69.23,41.06
+Data Scientist,llm_genai_pct,Moving average (7),2026-12-02,25.0,41.06
+Data Scientist,llm_genai_pct,Linear trend,2026-11-20,33.33,39.77
+Data Scientist,llm_genai_pct,Linear trend,2026-11-21,53.33,39.11
+Data Scientist,llm_genai_pct,Linear trend,2026-11-22,50.0,38.46
+Data Scientist,llm_genai_pct,Linear trend,2026-11-23,36.36,37.8
+Data Scientist,llm_genai_pct,Linear trend,2026-11-24,33.33,37.14
+Data Scientist,llm_genai_pct,Linear trend,2026-11-26,23.08,36.48
+Data Scientist,llm_genai_pct,Linear trend,2026-11-27,50.0,35.83
+Data Scientist,llm_genai_pct,Linear trend,2026-11-28,33.33,35.17
+Data Scientist,llm_genai_pct,Linear trend,2026-11-29,100.0,34.51
+Data Scientist,llm_genai_pct,Linear trend,2026-11-30,31.25,33.86
+Data Scientist,llm_genai_pct,Linear trend,2026-12-01,69.23,33.2
+Data Scientist,llm_genai_pct,Linear trend,2026-12-02,25.0,32.54
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-20,33.33,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-21,53.33,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-22,50.0,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-23,36.36,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-24,33.33,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-26,23.08,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-27,50.0,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-28,33.33,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-29,100.0,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-11-30,31.25,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-12-01,69.23,46.67
+Data Scientist,llm_genai_pct,Simple exp. smoothing,2026-12-02,25.0,46.67
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-20,33.33,39.95
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-21,53.33,39.33
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-22,50.0,38.72
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-23,36.36,38.1
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-24,33.33,37.5
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-26,23.08,36.89
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-27,50.0,36.29
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-28,33.33,35.69
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-29,100.0,35.1
+Data Scientist,llm_genai_pct,Holt damped trend,2026-11-30,31.25,34.5
+Data Scientist,llm_genai_pct,Holt damped trend,2026-12-01,69.23,33.91
+Data Scientist,llm_genai_pct,Holt damped trend,2026-12-02,25.0,33.33
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-20,33.33,46.66
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-21,53.33,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-22,50.0,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-23,36.36,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-24,33.33,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-26,23.08,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-27,50.0,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-28,33.33,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-29,100.0,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-11-30,31.25,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-12-01,69.23,46.67
+Data Scientist,llm_genai_pct,"ARIMA(1,0,0)",2026-12-02,25.0,46.67
+Data Scientist,python_pct,Naive (last value),2026-11-20,93.33,69.23
+Data Scientist,python_pct,Naive (last value),2026-11-21,100.0,69.23
+Data Scientist,python_pct,Naive (last value),2026-11-22,75.0,69.23
+Data Scientist,python_pct,Naive (last value),2026-11-23,100.0,69.23
+Data Scientist,python_pct,Naive (last value),2026-11-24,73.33,69.23
+Data Scientist,python_pct,Naive (last value),2026-11-26,69.23,69.23
+Data Scientist,python_pct,Naive (last value),2026-11-27,25.0,69.23
+Data Scientist,python_pct,Naive (last value),2026-11-28,66.67,69.23
+Data Scientist,python_pct,Naive (last value),2026-11-29,100.0,69.23
+Data Scientist,python_pct,Naive (last value),2026-11-30,75.0,69.23
+Data Scientist,python_pct,Naive (last value),2026-12-01,76.92,69.23
+Data Scientist,python_pct,Naive (last value),2026-12-02,75.0,69.23
+Data Scientist,python_pct,Historical mean,2026-11-20,93.33,76.02
+Data Scientist,python_pct,Historical mean,2026-11-21,100.0,76.02
+Data Scientist,python_pct,Historical mean,2026-11-22,75.0,76.02
+Data Scientist,python_pct,Historical mean,2026-11-23,100.0,76.02
+Data Scientist,python_pct,Historical mean,2026-11-24,73.33,76.02
+Data Scientist,python_pct,Historical mean,2026-11-26,69.23,76.02
+Data Scientist,python_pct,Historical mean,2026-11-27,25.0,76.02
+Data Scientist,python_pct,Historical mean,2026-11-28,66.67,76.02
+Data Scientist,python_pct,Historical mean,2026-11-29,100.0,76.02
+Data Scientist,python_pct,Historical mean,2026-11-30,75.0,76.02
+Data Scientist,python_pct,Historical mean,2026-12-01,76.92,76.02
+Data Scientist,python_pct,Historical mean,2026-12-02,75.0,76.02
+Data Scientist,python_pct,Moving average (7),2026-11-20,93.33,75.67
+Data Scientist,python_pct,Moving average (7),2026-11-21,100.0,75.67
+Data Scientist,python_pct,Moving average (7),2026-11-22,75.0,75.67
+Data Scientist,python_pct,Moving average (7),2026-11-23,100.0,75.67
+Data Scientist,python_pct,Moving average (7),2026-11-24,73.33,75.67
+Data Scientist,python_pct,Moving average (7),2026-11-26,69.23,75.67
+Data Scientist,python_pct,Moving average (7),2026-11-27,25.0,75.67
+Data Scientist,python_pct,Moving average (7),2026-11-28,66.67,75.67
+Data Scientist,python_pct,Moving average (7),2026-11-29,100.0,75.67
+Data Scientist,python_pct,Moving average (7),2026-11-30,75.0,75.67
+Data Scientist,python_pct,Moving average (7),2026-12-01,76.92,75.67
+Data Scientist,python_pct,Moving average (7),2026-12-02,75.0,75.67
+Data Scientist,python_pct,Linear trend,2026-11-20,93.33,74.86
+Data Scientist,python_pct,Linear trend,2026-11-21,100.0,74.74
+Data Scientist,python_pct,Linear trend,2026-11-22,75.0,74.63
+Data Scientist,python_pct,Linear trend,2026-11-23,100.0,74.52
+Data Scientist,python_pct,Linear trend,2026-11-24,73.33,74.41
+Data Scientist,python_pct,Linear trend,2026-11-26,69.23,74.3
+Data Scientist,python_pct,Linear trend,2026-11-27,25.0,74.19
+Data Scientist,python_pct,Linear trend,2026-11-28,66.67,74.08
+Data Scientist,python_pct,Linear trend,2026-11-29,100.0,73.97
+Data Scientist,python_pct,Linear trend,2026-11-30,75.0,73.86
+Data Scientist,python_pct,Linear trend,2026-12-01,76.92,73.75
+Data Scientist,python_pct,Linear trend,2026-12-02,75.0,73.64
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-20,93.33,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-21,100.0,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-22,75.0,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-23,100.0,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-24,73.33,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-26,69.23,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-27,25.0,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-28,66.67,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-29,100.0,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-11-30,75.0,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-12-01,76.92,76.02
+Data Scientist,python_pct,Simple exp. smoothing,2026-12-02,75.0,76.02
+Data Scientist,python_pct,Holt damped trend,2026-11-20,93.33,74.06
+Data Scientist,python_pct,Holt damped trend,2026-11-21,100.0,74.04
+Data Scientist,python_pct,Holt damped trend,2026-11-22,75.0,74.02
+Data Scientist,python_pct,Holt damped trend,2026-11-23,100.0,74.01
+Data Scientist,python_pct,Holt damped trend,2026-11-24,73.33,74.0
+Data Scientist,python_pct,Holt damped trend,2026-11-26,69.23,73.99
+Data Scientist,python_pct,Holt damped trend,2026-11-27,25.0,73.98
+Data Scientist,python_pct,Holt damped trend,2026-11-28,66.67,73.98
+Data Scientist,python_pct,Holt damped trend,2026-11-29,100.0,73.98
+Data Scientist,python_pct,Holt damped trend,2026-11-30,75.0,73.97
+Data Scientist,python_pct,Holt damped trend,2026-12-01,76.92,73.97
+Data Scientist,python_pct,Holt damped trend,2026-12-02,75.0,73.97
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-20,93.33,78.38
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-21,100.0,74.72
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-22,75.0,76.18
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-23,100.0,75.6
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-24,73.33,75.83
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-26,69.23,75.74
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-27,25.0,75.78
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-28,66.67,75.76
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-29,100.0,75.77
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-11-30,75.0,75.77
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-12-01,76.92,75.77
+Data Scientist,python_pct,"ARIMA(1,0,0)",2026-12-02,75.0,75.77
+Data Scientist,sql_pct,Naive (last value),2026-11-20,80.0,61.54
+Data Scientist,sql_pct,Naive (last value),2026-11-21,66.67,61.54
+Data Scientist,sql_pct,Naive (last value),2026-11-22,37.5,61.54
+Data Scientist,sql_pct,Naive (last value),2026-11-23,72.73,61.54
+Data Scientist,sql_pct,Naive (last value),2026-11-24,80.0,61.54
+Data Scientist,sql_pct,Naive (last value),2026-11-26,61.54,61.54
+Data Scientist,sql_pct,Naive (last value),2026-11-27,0.0,61.54
+Data Scientist,sql_pct,Naive (last value),2026-11-28,33.33,61.54
+Data Scientist,sql_pct,Naive (last value),2026-11-29,0.0,61.54
+Data Scientist,sql_pct,Naive (last value),2026-11-30,75.0,61.54
+Data Scientist,sql_pct,Naive (last value),2026-12-01,69.23,61.54
+Data Scientist,sql_pct,Naive (last value),2026-12-02,66.67,61.54
+Data Scientist,sql_pct,Historical mean,2026-11-20,80.0,51.49
+Data Scientist,sql_pct,Historical mean,2026-11-21,66.67,51.49
+Data Scientist,sql_pct,Historical mean,2026-11-22,37.5,51.49
+Data Scientist,sql_pct,Historical mean,2026-11-23,72.73,51.49
+Data Scientist,sql_pct,Historical mean,2026-11-24,80.0,51.49
+Data Scientist,sql_pct,Historical mean,2026-11-26,61.54,51.49
+Data Scientist,sql_pct,Historical mean,2026-11-27,0.0,51.49
+Data Scientist,sql_pct,Historical mean,2026-11-28,33.33,51.49
+Data Scientist,sql_pct,Historical mean,2026-11-29,0.0,51.49
+Data Scientist,sql_pct,Historical mean,2026-11-30,75.0,51.49
+Data Scientist,sql_pct,Historical mean,2026-12-01,69.23,51.49
+Data Scientist,sql_pct,Historical mean,2026-12-02,66.67,51.49
+Data Scientist,sql_pct,Moving average (7),2026-11-20,80.0,46.84
+Data Scientist,sql_pct,Moving average (7),2026-11-21,66.67,46.84
+Data Scientist,sql_pct,Moving average (7),2026-11-22,37.5,46.84
+Data Scientist,sql_pct,Moving average (7),2026-11-23,72.73,46.84
+Data Scientist,sql_pct,Moving average (7),2026-11-24,80.0,46.84
+Data Scientist,sql_pct,Moving average (7),2026-11-26,61.54,46.84
+Data Scientist,sql_pct,Moving average (7),2026-11-27,0.0,46.84
+Data Scientist,sql_pct,Moving average (7),2026-11-28,33.33,46.84
+Data Scientist,sql_pct,Moving average (7),2026-11-29,0.0,46.84
+Data Scientist,sql_pct,Moving average (7),2026-11-30,75.0,46.84
+Data Scientist,sql_pct,Moving average (7),2026-12-01,69.23,46.84
+Data Scientist,sql_pct,Moving average (7),2026-12-02,66.67,46.84
+Data Scientist,sql_pct,Linear trend,2026-11-20,80.0,43.75
+Data Scientist,sql_pct,Linear trend,2026-11-21,66.67,43.01
+Data Scientist,sql_pct,Linear trend,2026-11-22,37.5,42.28
+Data Scientist,sql_pct,Linear trend,2026-11-23,72.73,41.54
+Data Scientist,sql_pct,Linear trend,2026-11-24,80.0,40.8
+Data Scientist,sql_pct,Linear trend,2026-11-26,61.54,40.06
+Data Scientist,sql_pct,Linear trend,2026-11-27,0.0,39.33
+Data Scientist,sql_pct,Linear trend,2026-11-28,33.33,38.59
+Data Scientist,sql_pct,Linear trend,2026-11-29,0.0,37.85
+Data Scientist,sql_pct,Linear trend,2026-11-30,75.0,37.11
+Data Scientist,sql_pct,Linear trend,2026-12-01,69.23,36.38
+Data Scientist,sql_pct,Linear trend,2026-12-02,66.67,35.64
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-20,80.0,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-21,66.67,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-22,37.5,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-23,72.73,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-24,80.0,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-26,61.54,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-27,0.0,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-28,33.33,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-29,0.0,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-11-30,75.0,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-12-01,69.23,51.49
+Data Scientist,sql_pct,Simple exp. smoothing,2026-12-02,66.67,51.49
+Data Scientist,sql_pct,Holt damped trend,2026-11-20,80.0,46.52
+Data Scientist,sql_pct,Holt damped trend,2026-11-21,66.67,46.47
+Data Scientist,sql_pct,Holt damped trend,2026-11-22,37.5,46.43
+Data Scientist,sql_pct,Holt damped trend,2026-11-23,72.73,46.4
+Data Scientist,sql_pct,Holt damped trend,2026-11-24,80.0,46.38
+Data Scientist,sql_pct,Holt damped trend,2026-11-26,61.54,46.36
+Data Scientist,sql_pct,Holt damped trend,2026-11-27,0.0,46.34
+Data Scientist,sql_pct,Holt damped trend,2026-11-28,33.33,46.33
+Data Scientist,sql_pct,Holt damped trend,2026-11-29,0.0,46.32
+Data Scientist,sql_pct,Holt damped trend,2026-11-30,75.0,46.31
+Data Scientist,sql_pct,Holt damped trend,2026-12-01,69.23,46.3
+Data Scientist,sql_pct,Holt damped trend,2026-12-02,66.67,46.3
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-20,80.0,49.44
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-21,66.67,51.42
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-22,37.5,51.1
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-23,72.73,51.15
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-24,80.0,51.14
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-26,61.54,51.15
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-27,0.0,51.15
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-28,33.33,51.15
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-29,0.0,51.15
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-11-30,75.0,51.15
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-12-01,69.23,51.15
+Data Scientist,sql_pct,"ARIMA(1,0,0)",2026-12-02,66.67,51.15
+Data Scientist,remote_pct,Naive (last value),2026-11-20,13.33,0.0
+Data Scientist,remote_pct,Naive (last value),2026-11-21,13.33,0.0
+Data Scientist,remote_pct,Naive (last value),2026-11-22,25.0,0.0
+Data Scientist,remote_pct,Naive (last value),2026-11-23,18.18,0.0
+Data Scientist,remote_pct,Naive (last value),2026-11-24,13.33,0.0
+Data Scientist,remote_pct,Naive (last value),2026-11-26,15.38,0.0
+Data Scientist,remote_pct,Naive (last value),2026-11-27,0.0,0.0
+Data Scientist,remote_pct,Naive (last value),2026-11-28,0.0,0.0
+Data Scientist,remote_pct,Naive (last value),2026-11-29,100.0,0.0
+Data Scientist,remote_pct,Naive (last value),2026-11-30,12.5,0.0
+Data Scientist,remote_pct,Naive (last value),2026-12-01,0.0,0.0
+Data Scientist,remote_pct,Naive (last value),2026-12-02,16.67,0.0
+Data Scientist,remote_pct,Historical mean,2026-11-20,13.33,11.81
+Data Scientist,remote_pct,Historical mean,2026-11-21,13.33,11.81
+Data Scientist,remote_pct,Historical mean,2026-11-22,25.0,11.81
+Data Scientist,remote_pct,Historical mean,2026-11-23,18.18,11.81
+Data Scientist,remote_pct,Historical mean,2026-11-24,13.33,11.81
+Data Scientist,remote_pct,Historical mean,2026-11-26,15.38,11.81
+Data Scientist,remote_pct,Historical mean,2026-11-27,0.0,11.81
+Data Scientist,remote_pct,Historical mean,2026-11-28,0.0,11.81
+Data Scientist,remote_pct,Historical mean,2026-11-29,100.0,11.81
+Data Scientist,remote_pct,Historical mean,2026-11-30,12.5,11.81
+Data Scientist,remote_pct,Historical mean,2026-12-01,0.0,11.81
+Data Scientist,remote_pct,Historical mean,2026-12-02,16.67,11.81
+Data Scientist,remote_pct,Moving average (7),2026-11-20,13.33,11.95
+Data Scientist,remote_pct,Moving average (7),2026-11-21,13.33,11.95
+Data Scientist,remote_pct,Moving average (7),2026-11-22,25.0,11.95
+Data Scientist,remote_pct,Moving average (7),2026-11-23,18.18,11.95
+Data Scientist,remote_pct,Moving average (7),2026-11-24,13.33,11.95
+Data Scientist,remote_pct,Moving average (7),2026-11-26,15.38,11.95
+Data Scientist,remote_pct,Moving average (7),2026-11-27,0.0,11.95
+Data Scientist,remote_pct,Moving average (7),2026-11-28,0.0,11.95
+Data Scientist,remote_pct,Moving average (7),2026-11-29,100.0,11.95
+Data Scientist,remote_pct,Moving average (7),2026-11-30,12.5,11.95
+Data Scientist,remote_pct,Moving average (7),2026-12-01,0.0,11.95
+Data Scientist,remote_pct,Moving average (7),2026-12-02,16.67,11.95
+Data Scientist,remote_pct,Linear trend,2026-11-20,13.33,11.67
+Data Scientist,remote_pct,Linear trend,2026-11-21,13.33,11.65
+Data Scientist,remote_pct,Linear trend,2026-11-22,25.0,11.64
+Data Scientist,remote_pct,Linear trend,2026-11-23,18.18,11.63
+Data Scientist,remote_pct,Linear trend,2026-11-24,13.33,11.61
+Data Scientist,remote_pct,Linear trend,2026-11-26,15.38,11.6
+Data Scientist,remote_pct,Linear trend,2026-11-27,0.0,11.59
+Data Scientist,remote_pct,Linear trend,2026-11-28,0.0,11.57
+Data Scientist,remote_pct,Linear trend,2026-11-29,100.0,11.56
+Data Scientist,remote_pct,Linear trend,2026-11-30,12.5,11.55
+Data Scientist,remote_pct,Linear trend,2026-12-01,0.0,11.53
+Data Scientist,remote_pct,Linear trend,2026-12-02,16.67,11.52
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-20,13.33,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-21,13.33,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-22,25.0,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-23,18.18,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-24,13.33,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-26,15.38,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-27,0.0,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-28,0.0,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-29,100.0,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-11-30,12.5,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-12-01,0.0,11.81
+Data Scientist,remote_pct,Simple exp. smoothing,2026-12-02,16.67,11.81
+Data Scientist,remote_pct,Holt damped trend,2026-11-20,13.33,11.58
+Data Scientist,remote_pct,Holt damped trend,2026-11-21,13.33,11.58
+Data Scientist,remote_pct,Holt damped trend,2026-11-22,25.0,11.58
+Data Scientist,remote_pct,Holt damped trend,2026-11-23,18.18,11.58
+Data Scientist,remote_pct,Holt damped trend,2026-11-24,13.33,11.58
+Data Scientist,remote_pct,Holt damped trend,2026-11-26,15.38,11.57
+Data Scientist,remote_pct,Holt damped trend,2026-11-27,0.0,11.57
+Data Scientist,remote_pct,Holt damped trend,2026-11-28,0.0,11.57
+Data Scientist,remote_pct,Holt damped trend,2026-11-29,100.0,11.57
+Data Scientist,remote_pct,Holt damped trend,2026-11-30,12.5,11.57
+Data Scientist,remote_pct,Holt damped trend,2026-12-01,0.0,11.57
+Data Scientist,remote_pct,Holt damped trend,2026-12-02,16.67,11.57
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-20,13.33,15.75
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-21,13.33,10.78
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-22,25.0,12.35
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-23,18.18,11.86
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-24,13.33,12.01
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-26,15.38,11.96
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-27,0.0,11.98
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-28,0.0,11.97
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-29,100.0,11.98
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-11-30,12.5,11.98
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-12-01,0.0,11.98
+Data Scientist,remote_pct,"ARIMA(1,0,0)",2026-12-02,16.67,11.98
+Data Scientist,median_salary,Naive (last value),2026-11-20,172250.0,193375.0
+Data Scientist,median_salary,Naive (last value),2026-11-21,160000.0,193375.0
+Data Scientist,median_salary,Naive (last value),2026-11-22,107000.0,193375.0
+Data Scientist,median_salary,Naive (last value),2026-11-23,199500.0,193375.0
+Data Scientist,median_salary,Naive (last value),2026-11-24,95500.0,193375.0
+Data Scientist,median_salary,Naive (last value),2026-11-26,117572.5,193375.0
+Data Scientist,median_salary,Naive (last value),2026-11-27,152422.75,193375.0
+Data Scientist,median_salary,Naive (last value),2026-11-30,149450.0,193375.0
+Data Scientist,median_salary,Naive (last value),2026-12-01,162000.0,193375.0
+Data Scientist,median_salary,Naive (last value),2026-12-02,148675.0,193375.0
+Data Scientist,median_salary,Historical mean,2026-11-20,172250.0,166561.42
+Data Scientist,median_salary,Historical mean,2026-11-21,160000.0,166561.42
+Data Scientist,median_salary,Historical mean,2026-11-22,107000.0,166561.42
+Data Scientist,median_salary,Historical mean,2026-11-23,199500.0,166561.42
+Data Scientist,median_salary,Historical mean,2026-11-24,95500.0,166561.42
+Data Scientist,median_salary,Historical mean,2026-11-26,117572.5,166561.42
+Data Scientist,median_salary,Historical mean,2026-11-27,152422.75,166561.42
+Data Scientist,median_salary,Historical mean,2026-11-30,149450.0,166561.42
+Data Scientist,median_salary,Historical mean,2026-12-01,162000.0,166561.42
+Data Scientist,median_salary,Historical mean,2026-12-02,148675.0,166561.42
+Data Scientist,median_salary,Moving average (7),2026-11-20,172250.0,175925.14
+Data Scientist,median_salary,Moving average (7),2026-11-21,160000.0,175925.14
+Data Scientist,median_salary,Moving average (7),2026-11-22,107000.0,175925.14
+Data Scientist,median_salary,Moving average (7),2026-11-23,199500.0,175925.14
+Data Scientist,median_salary,Moving average (7),2026-11-24,95500.0,175925.14
+Data Scientist,median_salary,Moving average (7),2026-11-26,117572.5,175925.14
+Data Scientist,median_salary,Moving average (7),2026-11-27,152422.75,175925.14
+Data Scientist,median_salary,Moving average (7),2026-11-30,149450.0,175925.14
+Data Scientist,median_salary,Moving average (7),2026-12-01,162000.0,175925.14
+Data Scientist,median_salary,Moving average (7),2026-12-02,148675.0,175925.14
+Data Scientist,median_salary,Linear trend,2026-11-20,172250.0,172330.83
+Data Scientist,median_salary,Linear trend,2026-11-21,160000.0,172880.3
+Data Scientist,median_salary,Linear trend,2026-11-22,107000.0,173429.77
+Data Scientist,median_salary,Linear trend,2026-11-23,199500.0,173979.24
+Data Scientist,median_salary,Linear trend,2026-11-24,95500.0,174528.7
+Data Scientist,median_salary,Linear trend,2026-11-26,117572.5,175078.17
+Data Scientist,median_salary,Linear trend,2026-11-27,152422.75,175627.64
+Data Scientist,median_salary,Linear trend,2026-11-30,149450.0,176177.11
+Data Scientist,median_salary,Linear trend,2026-12-01,162000.0,176726.57
+Data Scientist,median_salary,Linear trend,2026-12-02,148675.0,177276.04
+Data Scientist,median_salary,Simple exp. smoothing,2026-11-20,172250.0,166559.4
+Data Scientist,median_salary,Simple exp. smoothing,2026-11-21,160000.0,166559.4
+Data Scientist,median_salary,Simple exp. smoothing,2026-11-22,107000.0,166559.4
+Data Scientist,median_salary,Simple exp. smoothing,2026-11-23,199500.0,166559.4
+Data Scientist,median_salary,Simple exp. smoothing,2026-11-24,95500.0,166559.4
+Data Scientist,median_salary,Simple exp. smoothing,2026-11-26,117572.5,166559.4
+Data Scientist,median_salary,Simple exp. smoothing,2026-11-27,152422.75,166559.4
+Data Scientist,median_salary,Simple exp. smoothing,2026-11-30,149450.0,166559.4
+Data Scientist,median_salary,Simple exp. smoothing,2026-12-01,162000.0,166559.4
+Data Scientist,median_salary,Simple exp. smoothing,2026-12-02,148675.0,166559.4
+Data Scientist,median_salary,Holt damped trend,2026-11-20,172250.0,165732.69
+Data Scientist,median_salary,Holt damped trend,2026-11-21,160000.0,165721.32
+Data Scientist,median_salary,Holt damped trend,2026-11-22,107000.0,165712.23
+Data Scientist,median_salary,Holt damped trend,2026-11-23,199500.0,165704.96
+Data Scientist,median_salary,Holt damped trend,2026-11-24,95500.0,165699.14
+Data Scientist,median_salary,Holt damped trend,2026-11-26,117572.5,165694.48
+Data Scientist,median_salary,Holt damped trend,2026-11-27,152422.75,165690.76
+Data Scientist,median_salary,Holt damped trend,2026-11-30,149450.0,165687.78
+Data Scientist,median_salary,Holt damped trend,2026-12-01,162000.0,165685.4
+Data Scientist,median_salary,Holt damped trend,2026-12-02,148675.0,165683.49
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-11-20,172250.0,165169.26
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-11-21,160000.0,166633.7
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-11-22,107000.0,166557.67
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-11-23,199500.0,166561.62
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-11-24,95500.0,166561.41
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-11-26,117572.5,166561.42
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-11-27,152422.75,166561.42
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-11-30,149450.0,166561.42
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-12-01,162000.0,166561.42
+Data Scientist,median_salary,"ARIMA(1,0,0)",2026-12-02,148675.0,166561.42
+Data Analyst,llm_genai_pct,Naive (last value),2026-11-20,15.38,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-11-21,6.67,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-11-22,11.11,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-11-24,5.88,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-11-26,20.0,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-11-27,21.43,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-11-28,0.0,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-11-29,50.0,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-11-30,6.9,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-12-01,6.67,14.29
+Data Analyst,llm_genai_pct,Naive (last value),2026-12-02,0.0,14.29
+Data Analyst,llm_genai_pct,Historical mean,2026-11-20,15.38,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-11-21,6.67,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-11-22,11.11,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-11-24,5.88,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-11-26,20.0,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-11-27,21.43,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-11-28,0.0,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-11-29,50.0,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-11-30,6.9,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-12-01,6.67,5.15
+Data Analyst,llm_genai_pct,Historical mean,2026-12-02,0.0,5.15
+Data Analyst,llm_genai_pct,Moving average (7),2026-11-20,15.38,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-11-21,6.67,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-11-22,11.11,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-11-24,5.88,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-11-26,20.0,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-11-27,21.43,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-11-28,0.0,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-11-29,50.0,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-11-30,6.9,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-12-01,6.67,4.18
+Data Analyst,llm_genai_pct,Moving average (7),2026-12-02,0.0,4.18
+Data Analyst,llm_genai_pct,Linear trend,2026-11-20,15.38,4.09
+Data Analyst,llm_genai_pct,Linear trend,2026-11-21,6.67,3.97
+Data Analyst,llm_genai_pct,Linear trend,2026-11-22,11.11,3.86
+Data Analyst,llm_genai_pct,Linear trend,2026-11-24,5.88,3.74
+Data Analyst,llm_genai_pct,Linear trend,2026-11-26,20.0,3.62
+Data Analyst,llm_genai_pct,Linear trend,2026-11-27,21.43,3.5
+Data Analyst,llm_genai_pct,Linear trend,2026-11-28,0.0,3.39
+Data Analyst,llm_genai_pct,Linear trend,2026-11-29,50.0,3.27
+Data Analyst,llm_genai_pct,Linear trend,2026-11-30,6.9,3.15
+Data Analyst,llm_genai_pct,Linear trend,2026-12-01,6.67,3.03
+Data Analyst,llm_genai_pct,Linear trend,2026-12-02,0.0,2.92
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-11-20,15.38,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-11-21,6.67,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-11-22,11.11,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-11-24,5.88,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-11-26,20.0,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-11-27,21.43,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-11-28,0.0,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-11-29,50.0,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-11-30,6.9,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-12-01,6.67,5.15
+Data Analyst,llm_genai_pct,Simple exp. smoothing,2026-12-02,0.0,5.15
+Data Analyst,llm_genai_pct,Holt damped trend,2026-11-20,15.38,4.32
+Data Analyst,llm_genai_pct,Holt damped trend,2026-11-21,6.67,4.3
+Data Analyst,llm_genai_pct,Holt damped trend,2026-11-22,11.11,4.29
+Data Analyst,llm_genai_pct,Holt damped trend,2026-11-24,5.88,4.28
+Data Analyst,llm_genai_pct,Holt damped trend,2026-11-26,20.0,4.27
+Data Analyst,llm_genai_pct,Holt damped trend,2026-11-27,21.43,4.27
+Data Analyst,llm_genai_pct,Holt damped trend,2026-11-28,0.0,4.26
+Data Analyst,llm_genai_pct,Holt damped trend,2026-11-29,50.0,4.26
+Data Analyst,llm_genai_pct,Holt damped trend,2026-11-30,6.9,4.26
+Data Analyst,llm_genai_pct,Holt damped trend,2026-12-01,6.67,4.26
+Data Analyst,llm_genai_pct,Holt damped trend,2026-12-02,0.0,4.25
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-11-20,15.38,4.37
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-11-21,6.67,5.16
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-11-22,11.11,5.1
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-11-24,5.88,5.1
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-11-26,20.0,5.1
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-11-27,21.43,5.1
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-11-28,0.0,5.1
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-11-29,50.0,5.1
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-11-30,6.9,5.1
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-12-01,6.67,5.1
+Data Analyst,llm_genai_pct,"ARIMA(1,0,0)",2026-12-02,0.0,5.1
+Data Analyst,python_pct,Naive (last value),2026-11-20,38.46,7.14
+Data Analyst,python_pct,Naive (last value),2026-11-21,46.67,7.14
+Data Analyst,python_pct,Naive (last value),2026-11-22,44.44,7.14
+Data Analyst,python_pct,Naive (last value),2026-11-24,29.41,7.14
+Data Analyst,python_pct,Naive (last value),2026-11-26,33.33,7.14
+Data Analyst,python_pct,Naive (last value),2026-11-27,14.29,7.14
+Data Analyst,python_pct,Naive (last value),2026-11-28,7.14,7.14
+Data Analyst,python_pct,Naive (last value),2026-11-29,66.67,7.14
+Data Analyst,python_pct,Naive (last value),2026-11-30,31.03,7.14
+Data Analyst,python_pct,Naive (last value),2026-12-01,26.67,7.14
+Data Analyst,python_pct,Naive (last value),2026-12-02,30.77,7.14
+Data Analyst,python_pct,Historical mean,2026-11-20,38.46,29.5
+Data Analyst,python_pct,Historical mean,2026-11-21,46.67,29.5
+Data Analyst,python_pct,Historical mean,2026-11-22,44.44,29.5
+Data Analyst,python_pct,Historical mean,2026-11-24,29.41,29.5
+Data Analyst,python_pct,Historical mean,2026-11-26,33.33,29.5
+Data Analyst,python_pct,Historical mean,2026-11-27,14.29,29.5
+Data Analyst,python_pct,Historical mean,2026-11-28,7.14,29.5
+Data Analyst,python_pct,Historical mean,2026-11-29,66.67,29.5
+Data Analyst,python_pct,Historical mean,2026-11-30,31.03,29.5
+Data Analyst,python_pct,Historical mean,2026-12-01,26.67,29.5
+Data Analyst,python_pct,Historical mean,2026-12-02,30.77,29.5
+Data Analyst,python_pct,Moving average (7),2026-11-20,38.46,22.38
+Data Analyst,python_pct,Moving average (7),2026-11-21,46.67,22.38
+Data Analyst,python_pct,Moving average (7),2026-11-22,44.44,22.38
+Data Analyst,python_pct,Moving average (7),2026-11-24,29.41,22.38
+Data Analyst,python_pct,Moving average (7),2026-11-26,33.33,22.38
+Data Analyst,python_pct,Moving average (7),2026-11-27,14.29,22.38
+Data Analyst,python_pct,Moving average (7),2026-11-28,7.14,22.38
+Data Analyst,python_pct,Moving average (7),2026-11-29,66.67,22.38
+Data Analyst,python_pct,Moving average (7),2026-11-30,31.03,22.38
+Data Analyst,python_pct,Moving average (7),2026-12-01,26.67,22.38
+Data Analyst,python_pct,Moving average (7),2026-12-02,30.77,22.38
+Data Analyst,python_pct,Linear trend,2026-11-20,38.46,22.0
+Data Analyst,python_pct,Linear trend,2026-11-21,46.67,21.17
+Data Analyst,python_pct,Linear trend,2026-11-22,44.44,20.33
+Data Analyst,python_pct,Linear trend,2026-11-24,29.41,19.5
+Data Analyst,python_pct,Linear trend,2026-11-26,33.33,18.67
+Data Analyst,python_pct,Linear trend,2026-11-27,14.29,17.84
+Data Analyst,python_pct,Linear trend,2026-11-28,7.14,17.0
+Data Analyst,python_pct,Linear trend,2026-11-29,66.67,16.17
+Data Analyst,python_pct,Linear trend,2026-11-30,31.03,15.34
+Data Analyst,python_pct,Linear trend,2026-12-01,26.67,14.5
+Data Analyst,python_pct,Linear trend,2026-12-02,30.77,13.67
+Data Analyst,python_pct,Simple exp. smoothing,2026-11-20,38.46,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-11-21,46.67,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-11-22,44.44,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-11-24,29.41,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-11-26,33.33,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-11-27,14.29,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-11-28,7.14,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-11-29,66.67,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-11-30,31.03,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-12-01,26.67,29.5
+Data Analyst,python_pct,Simple exp. smoothing,2026-12-02,30.77,29.5
+Data Analyst,python_pct,Holt damped trend,2026-11-20,38.46,22.21
+Data Analyst,python_pct,Holt damped trend,2026-11-21,46.67,21.43
+Data Analyst,python_pct,Holt damped trend,2026-11-22,44.44,20.65
+Data Analyst,python_pct,Holt damped trend,2026-11-24,29.41,19.88
+Data Analyst,python_pct,Holt damped trend,2026-11-26,33.33,19.1
+Data Analyst,python_pct,Holt damped trend,2026-11-27,14.29,18.34
+Data Analyst,python_pct,Holt damped trend,2026-11-28,7.14,17.57
+Data Analyst,python_pct,Holt damped trend,2026-11-29,66.67,16.81
+Data Analyst,python_pct,Holt damped trend,2026-11-30,31.03,16.05
+Data Analyst,python_pct,Holt damped trend,2026-12-01,26.67,15.3
+Data Analyst,python_pct,Holt damped trend,2026-12-02,30.77,14.55
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-11-20,38.46,31.35
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-11-21,46.67,29.44
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-11-22,44.44,29.59
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-11-24,29.41,29.58
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-11-26,33.33,29.58
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-11-27,14.29,29.58
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-11-28,7.14,29.58
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-11-29,66.67,29.58
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-11-30,31.03,29.58
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-12-01,26.67,29.58
+Data Analyst,python_pct,"ARIMA(1,0,0)",2026-12-02,30.77,29.58
+Data Analyst,sql_pct,Naive (last value),2026-11-20,61.54,35.71
+Data Analyst,sql_pct,Naive (last value),2026-11-21,53.33,35.71
+Data Analyst,sql_pct,Naive (last value),2026-11-22,22.22,35.71
+Data Analyst,sql_pct,Naive (last value),2026-11-24,17.65,35.71
+Data Analyst,sql_pct,Naive (last value),2026-11-26,53.33,35.71
+Data Analyst,sql_pct,Naive (last value),2026-11-27,14.29,35.71
+Data Analyst,sql_pct,Naive (last value),2026-11-28,28.57,35.71
+Data Analyst,sql_pct,Naive (last value),2026-11-29,66.67,35.71
+Data Analyst,sql_pct,Naive (last value),2026-11-30,51.72,35.71
+Data Analyst,sql_pct,Naive (last value),2026-12-01,60.0,35.71
+Data Analyst,sql_pct,Naive (last value),2026-12-02,53.85,35.71
+Data Analyst,sql_pct,Historical mean,2026-11-20,61.54,48.29
+Data Analyst,sql_pct,Historical mean,2026-11-21,53.33,48.29
+Data Analyst,sql_pct,Historical mean,2026-11-22,22.22,48.29
+Data Analyst,sql_pct,Historical mean,2026-11-24,17.65,48.29
+Data Analyst,sql_pct,Historical mean,2026-11-26,53.33,48.29
+Data Analyst,sql_pct,Historical mean,2026-11-27,14.29,48.29
+Data Analyst,sql_pct,Historical mean,2026-11-28,28.57,48.29
+Data Analyst,sql_pct,Historical mean,2026-11-29,66.67,48.29
+Data Analyst,sql_pct,Historical mean,2026-11-30,51.72,48.29
+Data Analyst,sql_pct,Historical mean,2026-12-01,60.0,48.29
+Data Analyst,sql_pct,Historical mean,2026-12-02,53.85,48.29
+Data Analyst,sql_pct,Moving average (7),2026-11-20,61.54,41.75
+Data Analyst,sql_pct,Moving average (7),2026-11-21,53.33,41.75
+Data Analyst,sql_pct,Moving average (7),2026-11-22,22.22,41.75
+Data Analyst,sql_pct,Moving average (7),2026-11-24,17.65,41.75
+Data Analyst,sql_pct,Moving average (7),2026-11-26,53.33,41.75
+Data Analyst,sql_pct,Moving average (7),2026-11-27,14.29,41.75
+Data Analyst,sql_pct,Moving average (7),2026-11-28,28.57,41.75
+Data Analyst,sql_pct,Moving average (7),2026-11-29,66.67,41.75
+Data Analyst,sql_pct,Moving average (7),2026-11-30,51.72,41.75
+Data Analyst,sql_pct,Moving average (7),2026-12-01,60.0,41.75
+Data Analyst,sql_pct,Moving average (7),2026-12-02,53.85,41.75
+Data Analyst,sql_pct,Linear trend,2026-11-20,61.54,40.64
+Data Analyst,sql_pct,Linear trend,2026-11-21,53.33,39.79
+Data Analyst,sql_pct,Linear trend,2026-11-22,22.22,38.94
+Data Analyst,sql_pct,Linear trend,2026-11-24,17.65,38.09
+Data Analyst,sql_pct,Linear trend,2026-11-26,53.33,37.24
+Data Analyst,sql_pct,Linear trend,2026-11-27,14.29,36.39
+Data Analyst,sql_pct,Linear trend,2026-11-28,28.57,35.54
+Data Analyst,sql_pct,Linear trend,2026-11-29,66.67,34.69
+Data Analyst,sql_pct,Linear trend,2026-11-30,51.72,33.83
+Data Analyst,sql_pct,Linear trend,2026-12-01,60.0,32.98
+Data Analyst,sql_pct,Linear trend,2026-12-02,53.85,32.13
+Data Analyst,sql_pct,Simple exp. smoothing,2026-11-20,61.54,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-11-21,53.33,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-11-22,22.22,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-11-24,17.65,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-11-26,53.33,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-11-27,14.29,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-11-28,28.57,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-11-29,66.67,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-11-30,51.72,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-12-01,60.0,48.29
+Data Analyst,sql_pct,Simple exp. smoothing,2026-12-02,53.85,48.29
+Data Analyst,sql_pct,Holt damped trend,2026-11-20,61.54,40.85
+Data Analyst,sql_pct,Holt damped trend,2026-11-21,53.33,40.05
+Data Analyst,sql_pct,Holt damped trend,2026-11-22,22.22,39.25
+Data Analyst,sql_pct,Holt damped trend,2026-11-24,17.65,38.45
+Data Analyst,sql_pct,Holt damped trend,2026-11-26,53.33,37.67
+Data Analyst,sql_pct,Holt damped trend,2026-11-27,14.29,36.88
+Data Analyst,sql_pct,Holt damped trend,2026-11-28,28.57,36.1
+Data Analyst,sql_pct,Holt damped trend,2026-11-29,66.67,35.32
+Data Analyst,sql_pct,Holt damped trend,2026-11-30,51.72,34.55
+Data Analyst,sql_pct,Holt damped trend,2026-12-01,60.0,33.78
+Data Analyst,sql_pct,Holt damped trend,2026-12-02,53.85,33.01
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-11-20,61.54,47.6
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-11-21,53.33,48.25
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-11-22,22.22,48.29
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-11-24,17.65,48.29
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-11-26,53.33,48.29
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-11-27,14.29,48.29
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-11-28,28.57,48.29
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-11-29,66.67,48.29
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-11-30,51.72,48.29
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-12-01,60.0,48.29
+Data Analyst,sql_pct,"ARIMA(1,0,0)",2026-12-02,53.85,48.29
+Data Analyst,remote_pct,Naive (last value),2026-11-20,15.38,7.14
+Data Analyst,remote_pct,Naive (last value),2026-11-21,6.67,7.14
+Data Analyst,remote_pct,Naive (last value),2026-11-22,55.56,7.14
+Data Analyst,remote_pct,Naive (last value),2026-11-24,5.88,7.14
+Data Analyst,remote_pct,Naive (last value),2026-11-26,13.33,7.14
+Data Analyst,remote_pct,Naive (last value),2026-11-27,0.0,7.14
+Data Analyst,remote_pct,Naive (last value),2026-11-28,7.14,7.14
+Data Analyst,remote_pct,Naive (last value),2026-11-29,0.0,7.14
+Data Analyst,remote_pct,Naive (last value),2026-11-30,20.69,7.14
+Data Analyst,remote_pct,Naive (last value),2026-12-01,6.67,7.14
+Data Analyst,remote_pct,Naive (last value),2026-12-02,0.0,7.14
+Data Analyst,remote_pct,Historical mean,2026-11-20,15.38,7.82
+Data Analyst,remote_pct,Historical mean,2026-11-21,6.67,7.82
+Data Analyst,remote_pct,Historical mean,2026-11-22,55.56,7.82
+Data Analyst,remote_pct,Historical mean,2026-11-24,5.88,7.82
+Data Analyst,remote_pct,Historical mean,2026-11-26,13.33,7.82
+Data Analyst,remote_pct,Historical mean,2026-11-27,0.0,7.82
+Data Analyst,remote_pct,Historical mean,2026-11-28,7.14,7.82
+Data Analyst,remote_pct,Historical mean,2026-11-29,0.0,7.82
+Data Analyst,remote_pct,Historical mean,2026-11-30,20.69,7.82
+Data Analyst,remote_pct,Historical mean,2026-12-01,6.67,7.82
+Data Analyst,remote_pct,Historical mean,2026-12-02,0.0,7.82
+Data Analyst,remote_pct,Moving average (7),2026-11-20,15.38,9.37
+Data Analyst,remote_pct,Moving average (7),2026-11-21,6.67,9.37
+Data Analyst,remote_pct,Moving average (7),2026-11-22,55.56,9.37
+Data Analyst,remote_pct,Moving average (7),2026-11-24,5.88,9.37
+Data Analyst,remote_pct,Moving average (7),2026-11-26,13.33,9.37
+Data Analyst,remote_pct,Moving average (7),2026-11-27,0.0,9.37
+Data Analyst,remote_pct,Moving average (7),2026-11-28,7.14,9.37
+Data Analyst,remote_pct,Moving average (7),2026-11-29,0.0,9.37
+Data Analyst,remote_pct,Moving average (7),2026-11-30,20.69,9.37
+Data Analyst,remote_pct,Moving average (7),2026-12-01,6.67,9.37
+Data Analyst,remote_pct,Moving average (7),2026-12-02,0.0,9.37
+Data Analyst,remote_pct,Linear trend,2026-11-20,15.38,9.51
+Data Analyst,remote_pct,Linear trend,2026-11-21,6.67,9.7
+Data Analyst,remote_pct,Linear trend,2026-11-22,55.56,9.88
+Data Analyst,remote_pct,Linear trend,2026-11-24,5.88,10.07
+Data Analyst,remote_pct,Linear trend,2026-11-26,13.33,10.26
+Data Analyst,remote_pct,Linear trend,2026-11-27,0.0,10.45
+Data Analyst,remote_pct,Linear trend,2026-11-28,7.14,10.64
+Data Analyst,remote_pct,Linear trend,2026-11-29,0.0,10.82
+Data Analyst,remote_pct,Linear trend,2026-11-30,20.69,11.01
+Data Analyst,remote_pct,Linear trend,2026-12-01,6.67,11.2
+Data Analyst,remote_pct,Linear trend,2026-12-02,0.0,11.39
+Data Analyst,remote_pct,Simple exp. smoothing,2026-11-20,15.38,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-11-21,6.67,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-11-22,55.56,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-11-24,5.88,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-11-26,13.33,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-11-27,0.0,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-11-28,7.14,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-11-29,0.0,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-11-30,20.69,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-12-01,6.67,7.82
+Data Analyst,remote_pct,Simple exp. smoothing,2026-12-02,0.0,7.82
+Data Analyst,remote_pct,Holt damped trend,2026-11-20,15.38,9.47
+Data Analyst,remote_pct,Holt damped trend,2026-11-21,6.67,9.65
+Data Analyst,remote_pct,Holt damped trend,2026-11-22,55.56,9.83
+Data Analyst,remote_pct,Holt damped trend,2026-11-24,5.88,10.0
+Data Analyst,remote_pct,Holt damped trend,2026-11-26,13.33,10.18
+Data Analyst,remote_pct,Holt damped trend,2026-11-27,0.0,10.35
+Data Analyst,remote_pct,Holt damped trend,2026-11-28,7.14,10.53
+Data Analyst,remote_pct,Holt damped trend,2026-11-29,0.0,10.7
+Data Analyst,remote_pct,Holt damped trend,2026-11-30,20.69,10.87
+Data Analyst,remote_pct,Holt damped trend,2026-12-01,6.67,11.04
+Data Analyst,remote_pct,Holt damped trend,2026-12-02,0.0,11.21
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-11-20,15.38,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-11-21,6.67,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-11-22,55.56,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-11-24,5.88,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-11-26,13.33,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-11-27,0.0,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-11-28,7.14,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-11-29,0.0,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-11-30,20.69,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-12-01,6.67,7.82
+Data Analyst,remote_pct,"ARIMA(1,0,0)",2026-12-02,0.0,7.82
+Data Analyst,median_salary,Naive (last value),2026-11-20,100000.0,92500.0
+Data Analyst,median_salary,Naive (last value),2026-11-21,75150.0,92500.0
+Data Analyst,median_salary,Naive (last value),2026-11-22,158000.0,92500.0
+Data Analyst,median_salary,Naive (last value),2026-11-24,71760.0,92500.0
+Data Analyst,median_salary,Naive (last value),2026-11-26,137000.0,92500.0
+Data Analyst,median_salary,Naive (last value),2026-11-27,107773.25,92500.0
+Data Analyst,median_salary,Naive (last value),2026-11-28,120000.0,92500.0
+Data Analyst,median_salary,Naive (last value),2026-11-29,132360.0,92500.0
+Data Analyst,median_salary,Naive (last value),2026-11-30,122000.0,92500.0
+Data Analyst,median_salary,Naive (last value),2026-12-01,90000.0,92500.0
+Data Analyst,median_salary,Naive (last value),2026-12-02,80000.0,92500.0
+Data Analyst,median_salary,Historical mean,2026-11-20,100000.0,91067.53
+Data Analyst,median_salary,Historical mean,2026-11-21,75150.0,91067.53
+Data Analyst,median_salary,Historical mean,2026-11-22,158000.0,91067.53
+Data Analyst,median_salary,Historical mean,2026-11-24,71760.0,91067.53
+Data Analyst,median_salary,Historical mean,2026-11-26,137000.0,91067.53
+Data Analyst,median_salary,Historical mean,2026-11-27,107773.25,91067.53
+Data Analyst,median_salary,Historical mean,2026-11-28,120000.0,91067.53
+Data Analyst,median_salary,Historical mean,2026-11-29,132360.0,91067.53
+Data Analyst,median_salary,Historical mean,2026-11-30,122000.0,91067.53
+Data Analyst,median_salary,Historical mean,2026-12-01,90000.0,91067.53
+Data Analyst,median_salary,Historical mean,2026-12-02,80000.0,91067.53
+Data Analyst,median_salary,Moving average (7),2026-11-20,100000.0,89941.61
+Data Analyst,median_salary,Moving average (7),2026-11-21,75150.0,89941.61
+Data Analyst,median_salary,Moving average (7),2026-11-22,158000.0,89941.61
+Data Analyst,median_salary,Moving average (7),2026-11-24,71760.0,89941.61
+Data Analyst,median_salary,Moving average (7),2026-11-26,137000.0,89941.61
+Data Analyst,median_salary,Moving average (7),2026-11-27,107773.25,89941.61
+Data Analyst,median_salary,Moving average (7),2026-11-28,120000.0,89941.61
+Data Analyst,median_salary,Moving average (7),2026-11-29,132360.0,89941.61
+Data Analyst,median_salary,Moving average (7),2026-11-30,122000.0,89941.61
+Data Analyst,median_salary,Moving average (7),2026-12-01,90000.0,89941.61
+Data Analyst,median_salary,Moving average (7),2026-12-02,80000.0,89941.61
+Data Analyst,median_salary,Linear trend,2026-11-20,100000.0,86561.61
+Data Analyst,median_salary,Linear trend,2026-11-21,75150.0,86060.96
+Data Analyst,median_salary,Linear trend,2026-11-22,158000.0,85560.3
+Data Analyst,median_salary,Linear trend,2026-11-24,71760.0,85059.64
+Data Analyst,median_salary,Linear trend,2026-11-26,137000.0,84558.99
+Data Analyst,median_salary,Linear trend,2026-11-27,107773.25,84058.33
+Data Analyst,median_salary,Linear trend,2026-11-28,120000.0,83557.67
+Data Analyst,median_salary,Linear trend,2026-11-29,132360.0,83057.01
+Data Analyst,median_salary,Linear trend,2026-11-30,122000.0,82556.36
+Data Analyst,median_salary,Linear trend,2026-12-01,90000.0,82055.7
+Data Analyst,median_salary,Linear trend,2026-12-02,80000.0,81555.04
+Data Analyst,median_salary,Simple exp. smoothing,2026-11-20,100000.0,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-11-21,75150.0,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-11-22,158000.0,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-11-24,71760.0,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-11-26,137000.0,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-11-27,107773.25,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-11-28,120000.0,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-11-29,132360.0,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-11-30,122000.0,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-12-01,90000.0,91067.49
+Data Analyst,median_salary,Simple exp. smoothing,2026-12-02,80000.0,91067.49
+Data Analyst,median_salary,Holt damped trend,2026-11-20,100000.0,88556.19
+Data Analyst,median_salary,Holt damped trend,2026-11-21,75150.0,88519.17
+Data Analyst,median_salary,Holt damped trend,2026-11-22,158000.0,88489.56
+Data Analyst,median_salary,Holt damped trend,2026-11-24,71760.0,88465.87
+Data Analyst,median_salary,Holt damped trend,2026-11-26,137000.0,88446.92
+Data Analyst,median_salary,Holt damped trend,2026-11-27,107773.25,88431.76
+Data Analyst,median_salary,Holt damped trend,2026-11-28,120000.0,88419.63
+Data Analyst,median_salary,Holt damped trend,2026-11-29,132360.0,88409.92
+Data Analyst,median_salary,Holt damped trend,2026-11-30,122000.0,88402.16
+Data Analyst,median_salary,Holt damped trend,2026-12-01,90000.0,88395.95
+Data Analyst,median_salary,Holt damped trend,2026-12-02,80000.0,88390.98
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-11-20,100000.0,90896.14
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-11-21,75150.0,91088.03
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-11-22,158000.0,91065.07
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-11-24,71760.0,91067.82
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-11-26,137000.0,91067.49
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-11-27,107773.25,91067.53
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-11-28,120000.0,91067.53
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-11-29,132360.0,91067.53
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-11-30,122000.0,91067.53
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-12-01,90000.0,91067.53
+Data Analyst,median_salary,"ARIMA(1,0,0)",2026-12-02,80000.0,91067.53

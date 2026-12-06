@@ -1,0 +1,9 @@
+model,llm_genai_pct,python_pct,sql_pct,remote_pct,median_salary
+"ARIMA(1,0,0)",9.9,15.9,15.9,7.0,18939.1
+Historical mean,9.8,16.0,15.9,7.0,18863.4
+Holt damped trend,10.7,16.0,19.5,7.0,19693.8
+Linear trend,10.8,16.7,19.7,7.1,21020.5
+Moving average (7),10.4,17.2,17.8,6.9,19271.6
+Naive (last value),10.2,24.1,16.1,10.0,19096.7
+Simple exp. smoothing,9.8,16.0,15.9,7.0,18863.4
+(noise floor),7.9,8.9,9.0,6.0,

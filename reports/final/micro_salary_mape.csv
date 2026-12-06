@@ -1,0 +1,8 @@
+model,Both roles,Data Analyst,Data Scientist
+"ARIMA(1,0,0)",14.5,22.2,23.2
+Historical mean,14.4,22.2,23.1
+Holt damped trend,15.6,22.7,22.7
+Linear trend,16.8,23.9,27.6
+Moving average (7),15.1,22.3,28.2
+Naive (last value),14.8,22.1,39.0
+Simple exp. smoothing,14.4,22.2,23.1

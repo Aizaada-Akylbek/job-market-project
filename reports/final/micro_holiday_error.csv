@@ -1,0 +1,8 @@
+model,MAE_before_holiday,MAE_holiday
+"ARIMA(1,0,0)",10.96,13.87
+Historical mean,11.02,13.85
+Holt damped trend,12.66,14.26
+Linear trend,13.34,13.86
+Moving average (7),12.72,13.57
+Naive (last value),15.21,14.94
+Simple exp. smoothing,11.02,13.85

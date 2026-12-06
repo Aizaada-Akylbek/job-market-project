@@ -1,0 +1,239 @@
+city,state,n
+Washington,DC,34
+McLean,VA,23
+Seattle,WA,22
+Arlington,VA,20
+Boston,MA,17
+Austin,TX,17
+Mountain View,CA,14
+Chicago,IL,14
+Sunnyvale,CA,10
+Redmond,WA,9
+San Francisco,CA,9
+Tampa,FL,9
+Atlanta,GA,9
+Jersey City,NJ,8
+Columbus,OH,7
+Charlotte,NC,7
+Los Angeles,CA,7
+Pleasant Prairie,WI,7
+St. Louis,MO,6
+Minneapolis,MN,6
+Houston,TX,6
+Phoenix,AZ,6
+Lansing,MI,5
+Louisville,KY,5
+Miami,FL,5
+Baltimore,MD,5
+Eden Prairie,MN,5
+Indianapolis,IN,5
+Richland,WA,5
+Raleigh,NC,5
+Huntsville,AL,5
+Greensboro,NC,4
+Irving,TX,4
+Irvine,CA,4
+Portland,OR,4
+San Jose,CA,4
+Baton Rouge,LA,4
+Chantilly,VA,4
+San Diego,CA,4
+Reston,VA,4
+Springfield,VA,4
+Fremont,CA,3
+Cincinnati,OH,3
+Dallas,TX,3
+Fort Collins,CO,3
+Denver,CO,3
+San Antonio,TX,3
+Fort Worth,TX,3
+Lincoln,NE,3
+Menlo Park,CA,3
+Palo Alto,CA,3
+North Chicago,IL,3
+Tempe,AZ,3
+Milwaukee,WI,3
+Albany,NY,3
+Cambridge,MA,3
+Kirkland,WA,3
+Bethesda,MD,3
+Bellevue,WA,3
+Buffalo,NY,3
+Fairfax,VA,2
+El Segundo,CA,2
+Carteret,NJ,2
+Sparks,NV,2
+Salt Lake City,UT,2
+Scottsdale,AZ,2
+Richmond,VA,2
+Virginia Beach,VA,2
+Waltham,MA,2
+Wilmington,DE,2
+Sacramento,CA,2
+Tulsa,OK,2
+Plano,TX,2
+Philadelphia,PA,2
+Norfolk,VA,2
+Mount Pleasant,MI,2
+Nashville,TN,2
+Saint Paul,MN,2
+Lakewood,CO,2
+Naperville,IL,2
+Colorado Springs,CO,2
+College Station,TX,2
+Clarksburg,WV,2
+Brentwood,TN,2
+Auburn Hills,MI,2
+Boise,ID,2
+Alexandria,VA,2
+Cupertino,CA,2
+Culver City,CA,2
+Jacksonville,FL,2
+Jefferson City,MO,2
+Gaithersburg,MD,2
+Kansas City,MO,2
+Kenosha,WI,2
+Birmingham,AL,2
+Chapel Hill,NC,2
+Ann Arbor,MI,2
+Carmel,IN,2
+Alpharetta,GA,1
+Brooklyn,NY,1
+Camden,NJ,1
+Burbank,CA,1
+Cheshire,CT,1
+Charlottesville,VA,1
+Burlington,VT,1
+Brookfield,WI,1
+Bloomington,MN,1
+Bentonville,AR,1
+Arlington,TX,1
+Ashburn,VA,1
+Kingston,NY,1
+King of Prussia,PA,1
+Johns Creek,GA,1
+Kansas City,KS,1
+Iowa City,IA,1
+Inver Grove Heights,MN,1
+Fort Smith,AR,1
+Frisco,TX,1
+Grand Rapids,MI,1
+Gainesville,GA,1
+Green Bay,WI,1
+Grapevine,TX,1
+Greenwood Village,CO,1
+Herndon,VA,1
+Hillsboro,OR,1
+Hollis,NY,1
+Danville,VA,1
+Columbus,GA,1
+Conroe,TX,1
+Conway,AR,1
+Durham,NC,1
+Deerfield Beach,FL,1
+Elyria,OH,1
+Davenport,IA,1
+Eureka,CA,1
+Fairbanks,AK,1
+Fairfield,CT,1
+Fayetteville,NC,1
+Flagstaff,AZ,1
+Flint,MI,1
+Folsom,CA,1
+Fort Bragg,NC,1
+Cleveland,OH,1
+Clayton,NC,1
+Columbia,MO,1
+Columbia,SC,1
+Beavercreek,OH,1
+Aurora,CO,1
+Bellwood,IL,1
+Bloomington,IN,1
+Boulder,CO,1
+Alameda,CA,1
+Anniston,AL,1
+Appleton,WI,1
+Anaheim,CA,1
+Albuquerque,NM,1
+Alexandria,LA,1
+Mesa,AZ,1
+Mount Laurel,NJ,1
+Moscow,ID,1
+Morristown,NJ,1
+Mobile,AL,1
+Miramar,FL,1
+Melbourne,FL,1
+Lexington,KY,1
+Madison,WI,1
+Marietta,GA,1
+Maple Valley,WA,1
+Manchester,NH,1
+Laurel,MD,1
+Lee's Summit,MO,1
+Lakeland,FL,1
+Lake Forest,IL,1
+Lafayette,LA,1
+Portsmouth,NH,1
+Pontiac,MI,1
+Pompano Beach,FL,1
+Plantation,FL,1
+Pittsburgh,PA,1
+Parkersburg,WV,1
+Pensacola,FL,1
+Pinehurst,NC,1
+Painesville,OH,1
+Pascagoula,MS,1
+Okemos,MI,1
+Oklahoma City,OK,1
+Olathe,KS,1
+Olympia,WA,1
+Omaha,NE,1
+Orlando,FL,1
+Newark,NJ,1
+Newport News,VA,1
+New Orleans,LA,1
+Norristown,PA,1
+Norwood,MA,1
+Landover,MD,1
+Memphis,TN,1
+McKinney,TX,1
+Midland,TX,1
+Rockville,MD,1
+Richardson,TX,1
+Roanoke,VA,1
+Provo,UT,1
+Rutland,VT,1
+Redwood City,CA,1
+Princeton,NJ,1
+South El Monte,CA,1
+Sioux Falls,SD,1
+Simi Valley,CA,1
+Secaucus,NJ,1
+Santa Monica,CA,1
+Schaumburg,IL,1
+Sanford,NC,1
+Santa Fe Springs,CA,1
+Saint Peters,MO,1
+Redondo Beach,CA,1
+Providence,RI,1
+Tucson,AZ,1
+Sterling,VA,1
+Troy,MI,1
+Tukwila,WA,1
+South San Francisco,CA,1
+Vienna,VA,1
+Tyler,TX,1
+Tumwater,WA,1
+Tullahoma,TN,1
+Waukegan,IL,1
+West Des Moines,IA,1
+West Jordan,UT,1
+Warner Robins,GA,1
+West Valley City,UT,1
+Westminster,CO,1
+Westport,CT,1
+Wilmington,MA,1
+Winchester,MA,1
+Winter Park,FL,1
+Woodlawn,MD,1
+Worcester,MA,1

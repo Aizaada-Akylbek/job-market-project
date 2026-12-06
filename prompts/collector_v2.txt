@@ -1,0 +1,64 @@
+Daily job-market data collection for my data science final project (collector prompt v2). Use the built-in browser on my laptop and save results into my folder C:\Users\Ayzaada\Documents\job-market-project\raw\ .
+
+Run TWO searches, one after the other, each posted in the last 24 hours, location "United States":
+  A) "Data Scientist" -> https://www.indeed.com/jobs?q=Data+Scientist&l=United+States&fromage=1
+  B) "Data Analyst"   -> https://www.indeed.com/jobs?q=Data+Analyst&l=United+States&fromage=1
+
+For EACH search, open the first 15 job postings one at a time (use the next results page if needed). Skip exact duplicates (same title + company, or same job_id already saved today in either search) and any listing whose page does not load; take the next one instead.
+
+Save each search into its OWN new file (today's date, Pacific time):
+  C:\Users\Ayzaada\Documents\job-market-project\raw\YYYY-MM-DD_data-scientist.json
+  C:\Users\Ayzaada\Documents\job-market-project\raw\YYYY-MM-DD_data-analyst.json
+Write and validate the first file before starting the second search. Never edit, overwrite, or delete older files. If a file with that name already exists, add _2 before .json.
+
+Each file must be valid JSON in exactly this format:
+
+{
+  "date_collected": "YYYY-MM-DD",
+  "source": "Indeed",
+  "search_term": "Data Scientist or Data Analyst",
+  "prompt_version": "v2",
+  "jobs": [
+    {
+      "job_id": "the jk= value from the URL",
+      "job_title": "",
+      "company": "",
+      "location": "",
+      "work_type": "remote | hybrid | onsite",
+      "salary_text": "exactly as shown, or not listed",
+      "salary_min": number or null,
+      "salary_max": number or null,
+      "salary_period": "year | hour | null",
+      "url": "https://www.indeed.com/viewjob?jk=<job_id>",
+      "h1b_sponsorship": "yes | no | not mentioned",
+      "opt_cpt_accepted": "yes | no | not mentioned",
+      "citizenship_or_clearance_required": "yes | no | not mentioned",
+      "visa_quote": "exact sentence about visa/sponsorship, or none",
+      "description": "full job description text"
+    }
+  ]
+}
+
+How to fill the visa fields:
+- Read the full description and look for: "sponsor", "sponsorship", "H-1B", "H1B", "OPT", "STEM OPT", "CPT", "work authorization", "authorized to work", "US citizen", "green card", "permanent resident", "security clearance".
+- "Will sponsor" / "visa sponsorship available" -> h1b_sponsorship: yes
+- "Unable to sponsor" / "no sponsorship now or in the future" / "must be authorized without sponsorship" -> h1b_sponsorship: no
+- "US citizens only" / "green card required" / "clearance required" -> citizenship_or_clearance_required: yes
+- Nothing mentioned -> "not mentioned". Do not guess from the company name or company size.
+- visa_quote must only be a sentence about sponsorship, visa, work authorization, citizenship, or clearance. Not E-Verify or EEO text.
+
+Salary rules:
+- salary_min / salary_max are plain numbers (e.g. 96670), no $ or commas. If only one number is shown, put it in both.
+- salary_period: "hour" for hourly pay, "year" for annual. Do not convert hourly to yearly.
+- If the Indeed header has no pay but the description states a range, use the description's range.
+
+Description rules:
+- Save the FULL description text (scroll / "Show more"). If a description is under 1,000 characters, re-check the page before saving.
+- Plain text, no extra quote marks. If parts are not in English, keep them and note the language at the start.
+
+Rules:
+- Do not apply to any job, click "Apply" or "Easy Apply", or change anything on my Indeed account. Only read and save.
+- If Indeed shows a CAPTCHA, "verify you are human", or blocks the page, do not try to get around it. Save whatever jobs you already have and report the problem.
+- Validate that each file is valid JSON before finishing.
+
+When finished, report for each search: how many jobs were saved, how many mention sponsorship (yes or no), how many require citizenship/clearance, and any problems.

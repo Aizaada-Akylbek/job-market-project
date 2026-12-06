@@ -1,0 +1,28 @@
+file,job_id,issue
+2026-10-22.json,(no id) Data Scientist,"missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,(no id) Junior Data Scientist,"missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,(no id) Junior Data Scientist,short description (775 chars)
+2026-10-22.json,(no id) Senior Data Scientist,"missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,(no id) Senior Data Scientist,"visa_quote is E-Verify text, not visa info"
+2026-10-22.json,(no id) Data Scientist - Forecasting,"missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,"(no id) Data Scientist, R&D","missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,(no id) Data Scientist Stf - E4,"missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,"(no id) Data Scientist, Product to Market (P2M) Optimization","missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,(no id) Applied Scientist,"missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,(no id) AI/ML Engineer,"missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,(no id) AI Data Scientist,"missing fields: job_id, salary_text, salary_min, salary_max, salary_period"
+2026-10-22.json,(no id) AI Data Scientist,short description (482 chars)
+2026-10-26.json,f0a6228c44cf897b,salary given but salary_period is null
+2026-10-28_data-analyst.json,cff0176c12345e10,salary given but salary_period is null
+2026-10-29_data-analyst.json,1a83614a6ebd2f86,short description (911 chars)
+2026-10-29_data-analyst.json,38180bf8edfb4dc8,salary given but salary_period is null
+2026-11-03_data-analyst.json,1d300474b2ca6046,salary given but salary_period is null
+2026-11-03_data-analyst.json,a275c3f72fa942f4,short description (735 chars)
+2026-11-03_data-scientist.json,39e254dcdf45be7a,salary given but salary_period is null
+2026-11-06_data-analyst.json,b0e402b43b65f1f3,salary given but salary_period is null
+2026-11-15_data-analyst.json,5b24ad421ae3142d,salary given but salary_period is null
+2026-11-17_data-analyst.json,846136169b915e3f,salary given but salary_period is null
+2026-11-18_data-scientist.json,8a42918b7f510a2d,salary given but salary_period is null
+2026-11-24_data-scientist.json,459da9ca8252bca2,short description (677 chars)
+2026-11-28_data-analyst.json,642dba3decc64387,salary given but salary_period is null
+2026-11-28_data-analyst.json,c350a50c60675374,salary given but salary_period is null

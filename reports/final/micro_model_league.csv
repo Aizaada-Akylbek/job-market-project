@@ -1,0 +1,8 @@
+model,mean_rank,wins,last_place,mean_MAE_vs_hist_mean
+Simple exp. smoothing,2.53,1,1,1.0
+Historical mean,2.6,3,1,1.0
+"ARIMA(1,0,0)",3.0,3,1,1.0
+Moving average (7),4.2,2,3,1.07
+Naive (last value),4.67,3,6,1.25
+Holt damped trend,5.07,1,9,1.09
+Linear trend,5.93,1,8,1.13

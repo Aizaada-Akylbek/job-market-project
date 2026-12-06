@@ -1,0 +1,21 @@
+stage,metric,value,note,pct,computed_at
+Raw,Daily files collected,71,one file per search per day,,2026-12-04 10:43
+Raw,Job records in raw files,952,everything the AI agent saved,,2026-12-04 10:43
+Removed,Old-format test records (no job_id),10,"first manual test run, 2026-10-22",1.1,2026-12-04 10:43
+Removed,Duplicate job_id inside one file,0,,0.0,2026-12-04 10:43
+Removed,Same job collected again on the same day,66,agent was re-run that day,6.9,2026-12-04 10:43
+Removed,Same job collected again on a later day,65,posting still open; kept as a sighting,6.8,2026-12-04 10:43
+Removed,"Reposted job (same title, company, location; new job_id)",5,kept the first one,0.5,2026-12-04 10:43
+Clean,Unique jobs after cleaning,806,table jobs_clean,84.7,2026-12-04 10:43
+Missing,No salary posted,154,"left empty, not guessed",19.1,2026-12-04 10:43
+Fixed,"Salary period missing, inferred from salary text",11,e.g. '$45 an hour' -> hour,1.4,2026-12-04 10:43
+Flagged,"Salary outliers (IQR rule, per role)",12,"kept in table, excluded from salary charts",1.5,2026-12-04 10:43
+Missing,H-1B sponsorship not mentioned,662,,82.1,2026-12-04 10:43
+Value,H-1B sponsorship: yes,23,,2.9,2026-12-04 10:43
+Value,H-1B sponsorship: no,121,,15.0,2026-12-04 10:43
+Missing,OPT/CPT not mentioned,769,,95.4,2026-12-04 10:43
+Value,Citizenship or clearance required: yes,175,,21.7,2026-12-04 10:43
+Missing,State could not be read from location,9,,1.1,2026-12-04 10:43
+Missing,Degree requirement not stated,306,,38.0,2026-12-04 10:43
+Missing,Years of experience not stated,336,,41.7,2026-12-04 10:43
+Warning,Short description (< 1000 chars),3,may be cut off,0.4,2026-12-04 10:43

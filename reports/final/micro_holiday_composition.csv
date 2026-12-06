@@ -1,0 +1,6 @@
+variable,normal_days_%,holiday_%,p_value,p_value_role_adjusted,n_holiday_jobs,n_normal_jobs
+LLM / GenAI,25.4,20.0,0.26,0.774,115,661
+Python,54.0,40.0,0.007,0.188,115,661
+SQL,51.3,47.0,0.45,0.573,115,661
+Fully remote,10.3,12.2,0.658,0.435,115,661
+Median salary ($),126425.0,125145.0,0.641,,115,661
