@@ -174,11 +174,12 @@ def main():
         ax.axvspan(HOL[0] - pd.Timedelta(hours=12), HOL[1] + pd.Timedelta(hours=12), color=HOLIDAY, alpha=0.12, lw=0)
         ax.axvline(TRAIN_END + pd.Timedelta(hours=12), color=TEXT2, lw=0.8, ls=":")
         ax.set_ylabel(LABEL[metric], fontsize=8)
-    fig.suptitle("Hold-out test on our Indeed data (both roles pooled)", x=0.01, ha="left", fontweight="bold", fontsize=12)
-    fig.text(0.01, 0.962, "Train Oct 28-Nov 19, test Nov 20-Dec 2 (12 collection days). Shaded = Thanksgiving-Black Friday weekend",
-             fontsize=8.5, color=TEXT2)
+    fig.suptitle("Hold-out test on our Indeed data (both roles pooled)", x=0.01, y=0.993, ha="left", va="top",
+                 fontweight="bold", fontsize=12)
+    fig.text(0.01, 0.966, "Train Oct 28-Nov 19, test Nov 20-Dec 2 (12 collection days). Shaded = Thanksgiving-Black Friday weekend",
+             ha="left", va="top", fontsize=8.5, color=TEXT2)
     axes[0].legend(ncol=3, loc="lower left", bbox_to_anchor=(0, 1.02), fontsize=7.5)
-    fig.tight_layout(rect=(0, 0, 1, 0.95))
+    fig.tight_layout(rect=(0, 0, 1, 0.958))
     fig.autofmt_xdate()
     fig.savefig(CH / "micro_holdout.png")
     plt.close(fig)
