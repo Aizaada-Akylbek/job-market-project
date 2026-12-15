@@ -31,6 +31,31 @@ st.set_page_config(page_title="Job Market Dashboard", page_icon="📊", layout="
 
 
 # ------------------------------------------------------------------ data
+@st.cache_data
+def holdout_train_series(role, metric):
+    """Training-day values exactly as in the paper's hold-out (src/holdout_final.py, Figure 13)."""
+    import holdout_final as hf
+    j, _ = hf.load()
+    dd = hf.daily(j, role)
+    s = dd[metric].dropna()
+    if metric == "median_salary":
+        s = s[dd.loc[s.index, "n_salary"] >= 3]
+    tr = s[:hf.TRAIN_END]
+    return tr.rename("value").rename_axis("date").reset_index()
+
+
+@st.cache_data(show_spinner="Computing the paper's figures from the database...")
+def paper_data(db_mtime):
+    """Data for the paper's figures, computed with the paper's own formulas (src/paper_charts.py).
+    db_mtime is the cache key: a new database -> recomputed."""
+    import analysis_charts as ac
+    import paper_charts as pc
+    j, sk = ac.load()
+    d = pc.compute(j, sk)
+    d["geo"], d["labels"] = pc.state_geo()
+    return d
+
+
 def update_if_needed(force=False):
     if force or run_pipeline.needs_update():
         with st.spinner("New data found - loading, cleaning and forecasting..."):
@@ -140,35 +165,100 @@ with tab_ts:
         st.altair_chart(alt.layer(*layers).properties(height=360), width="stretch")
         st.caption("Dots: daily actual values. Dashed: linear trend. Solid after the last day: 7-day forecast.")
 
-    st.subheader("Model comparison")
-    bt = data["bt"][(data["bt"]["metric"] == metric) & data["bt"]["role"].isin(roles)]
-    trend = (data["fc"][(data["fc"]["metric"] == metric) & (data["fc"]["model"] == "Linear regression")
-                        & data["fc"]["role"].isin(roles)]
-             .drop_duplicates("role")[["role", "trend_per_week", "trend_p_value"]])
-    col1, col2 = st.columns(2)
-    col1.dataframe(bt.pivot(index="model", columns="role", values="mae").round(2),
-                   width="stretch")
-    col1.caption(f"Back-test: models trained without the last {int(bt['test_days'].max()) if len(bt) else 4} "
-                 "days, mean absolute error (MAE) on those days. Lower is better.")
-    trend["significant (p<0.05)"] = trend["trend_p_value"] < 0.05
-    col2.dataframe(trend.set_index("role"), width="stretch")
-    col2.caption("Linear trend per week and its p-value. With only a few weeks of data, most trends "
-                 "are not yet statistically significant.")
+    # ---- Final hold-out test: the same numbers as the paper (Section 4, Tables 8-10, Figures 13 and 2)
+    st.subheader("Model test: 12-day hold-out (paper, Section 4)")
+    st.caption("Train Oct 23 - Nov 19, test Nov 20 - Dec 2 (12 collection days). Split fixed on Nov 20, "
+               "before any test data existed. 7 models fitted once on the training days. "
+               "Results from src/holdout_final.py (reports/final/micro_*.csv).")
+    FIN = SRC.parent / "reports" / "final"
+    HO_LABEL = {"llm_genai_pct": "LLM/GenAI (pp)", "python_pct": "Python (pp)", "sql_pct": "SQL (pp)",
+                "remote_pct": "Remote (pp)", "median_salary": "Median salary ($)"}
+    ho_role = "Both roles" if role == "Both" else role
+    preds = pd.read_csv(FIN / "micro_holdout_predictions.csv", parse_dates=["date"])
+    scores = pd.read_csv(FIN / "micro_holdout_scores.csv")
+    MODELS7 = ["Historical mean", "Simple exp. smoothing", "ARIMA(1,0,0)", "Moving average (7)",
+               "Holt damped trend", "Linear trend", "Naive (last value)"]
 
-    st.subheader("Collection volume")
-    v1, v2 = st.columns(2)
-    v1.altair_chart(alt.Chart(daily).mark_bar().encode(
-        x=alt.X("yearmonthdate(date):O", title=None), y=alt.Y("new_jobs:Q", title="New unique jobs"),
-        color=alt.Color("role:N", scale=ROLE_COLORS, title=None), xOffset="role:N",
-        tooltip=["role", "date:T", "new_jobs"]).properties(height=250), width="stretch")
-    v1.caption("Capped by design at 15 per search per day (10 before Oct 28).")
-    rep = daily.dropna(subset=["repeat_pct"])
-    v2.altair_chart((alt.Chart(rep).mark_line(point=True).encode(
-        x=alt.X("date:T", title=None), y=alt.Y("repeat_pct:Q", title="Already seen before (%)"),
-        color=alt.Color("role:N", scale=ROLE_COLORS, title=None))).properties(height=250),
-        width="stretch")
-    v2.caption("Share of 'posted in last 24 hours' results that were already collected on an earlier day "
-               "(Indeed re-posting old jobs).")
+    h1, h2 = st.columns([3, 1])
+    with h2:
+        ho_metric = st.selectbox("Target", list(HO_LABEL), format_func=lambda m: METRICS.get(m, m),
+                                 key="ho_metric")
+        ho_models = st.multiselect("Models", MODELS7, key="ho_models",
+                                   default=["Naive (last value)", "Historical mean", "Linear trend",
+                                            "Holt damped trend"])
+    with h1:
+        tr = holdout_train_series(ho_role, ho_metric)
+        pr = preds[(preds["role"] == ho_role) & (preds["metric"] == ho_metric)]
+        te = pr.drop_duplicates("date")[["date", "actual"]]
+        lay = [
+            alt.Chart(pd.DataFrame({"start": [pd.Timestamp("2026-11-25 12:00")],
+                                    "end": [pd.Timestamp("2026-11-30 12:00")]}))
+            .mark_rect(opacity=0.12, color="#f59e0b").encode(x="start:T", x2="end:T"),
+            alt.Chart(pd.DataFrame({"d": [pd.Timestamp("2026-11-19 12:00")]}))
+            .mark_rule(strokeDash=[2, 2], color="#888").encode(x="d:T"),
+            alt.Chart(tr.assign(series="Train (actual)")).mark_line(point=True, color="#9a9a9a")
+            .encode(x=alt.X("date:T", title=None), y=alt.Y("value:Q", title=METRICS.get(ho_metric, ho_metric)),
+                    tooltip=[alt.Tooltip("date:T"), alt.Tooltip("value:Q", format=",.1f")]),
+            alt.Chart(te).mark_line(point=True, color="#191919", strokeWidth=2.2)
+            .encode(x="date:T", y="actual:Q",
+                    tooltip=[alt.Tooltip("date:T"), alt.Tooltip("actual:Q", title="Test (actual)", format=",.1f")]),
+        ]
+        sel = pr[pr["model"].isin(ho_models)]
+        if not sel.empty:
+            lay.append(alt.Chart(sel).mark_line(strokeDash=[5, 3], strokeWidth=1.8)
+                       .encode(x="date:T", y="predicted:Q", color=alt.Color("model:N", title=None,
+                               legend=alt.Legend(orient="bottom")),
+                               tooltip=["model", alt.Tooltip("date:T"),
+                                        alt.Tooltip("predicted:Q", format=",.1f")]))
+        st.altair_chart(alt.layer(*lay).properties(height=340), width="stretch")
+        st.caption(f"{ho_role}. Grey: training days (actual). Black: test days (actual). Dashed: each model's "
+                   "forecast for the test days. Shaded: Thanksgiving - Black Friday weekend (Nov 26-30). "
+                   "Same data as Figure 13.")
+
+    sc = scores[(scores["role"] == ho_role) & (scores["metric"] == ho_metric)].set_index("model")
+    cols = ["MAE", "RMSE", "MAE_before_holiday", "MAE_holiday"] + (["MAPE_%"] if ho_metric == "median_salary" else [])
+    st.markdown(f"**Hold-out error for this target and role** ({ho_role}, lower is better)")
+    st.dataframe(sc[cols + ["rank"]].sort_values("rank"), width="stretch")
+    if ho_metric != "median_salary" and sc["noise_floor_MAE"].notna().any():
+        st.caption(f"Noise floor (error a perfect model would still make with ~28 postings a day): "
+                   f"{sc['noise_floor_MAE'].iloc[0]:.1f} pp.")
+
+    t1, t2 = st.columns(2)
+    pooled = pd.read_csv(FIN / "micro_pooled_mae.csv", index_col=0)
+    pooled.index = pooled.index.str.replace("(noise floor)", "Noise floor (perfect model)", regex=False)
+    pooled = pooled.rename(columns=HO_LABEL)
+    t1.markdown("**Table 8: Hold-out MAE, both roles pooled, 12 test days**")
+    t1.dataframe(pooled, width="stretch")
+    league = pd.read_csv(FIN / "micro_model_league.csv", index_col=0)
+    league.columns = ["Mean rank (1-7)", "Wins (of 15)", "Last place (of 15)", "MAE vs. historical mean"]
+    t2.markdown("**Table 9: Model league over all 15 series (3 roles x 5 targets)**")
+    t2.dataframe(league, width="stretch")
+    hol_err = pd.read_csv(FIN / "micro_holiday_error.csv", index_col=0)
+    hol_err.columns = ["MAE before holiday (pp)", "MAE holiday Nov 26-30 (pp)"]
+    t1.markdown("**Table 10: Hold-out error before vs. during the holiday (share targets, both roles)**")
+    t1.dataframe(hol_err, width="stretch")
+    t2.markdown("**Result**")
+    t2.write("Most accurate: historical mean and simple exponential smoothing, with ARIMA(1,0,0) "
+             "essentially tied. Most error: linear trend, Holt damped trend and naive. Daily samples are "
+             "dominated by sampling noise, so models that follow a slope or the last day turn noise into error.")
+
+    st.subheader("Collection volume (paper, Figure 2)")
+    vol = pd.read_csv(FIN / "micro_daily_volume.csv", index_col=0, parse_dates=True)
+    vl = (vol[["DS_new", "DA_new"]].rename(columns={"DS_new": "Data Scientist", "DA_new": "Data Analyst"})
+          .rename_axis("date").reset_index().melt("date", var_name="role", value_name="new"))
+    vl = vl[vl["role"].isin(roles)]
+    st.altair_chart(alt.layer(
+        alt.Chart(pd.DataFrame({"start": [pd.Timestamp("2026-11-25 12:00")],
+                                "end": [pd.Timestamp("2026-11-30 12:00")]}))
+        .mark_rect(opacity=0.12, color="#f59e0b").encode(x="start:T", x2="end:T"),
+        alt.Chart(pd.DataFrame({"y": [15]})).mark_rule(strokeDash=[2, 2], color="#888").encode(y="y:Q"),
+        alt.Chart(vl).mark_line(point=True).encode(
+            x=alt.X("date:T", title=None), y=alt.Y("new:Q", title="New unique postings", scale=alt.Scale(domain=[0, 31])),
+            color=alt.Color("role:N", scale=ROLE_COLORS, title=None),
+            tooltip=["role", alt.Tooltip("date:T"), "new"])).properties(height=260), width="stretch")
+    st.caption("New (never-seen) postings per search per day, 'posted in last 24 hours' filter. Dotted line: "
+               "collector target of 15 per search per day. Shaded: Nov 26-30. Thanksgiving week: the agent "
+               "could not find 15 new Data Scientist postings (4, 3 and 1 on Nov 27-29).")
 
 # ------------------------------------------------------------------ skills
 with tab_skills:
@@ -227,6 +317,13 @@ with tab_work:
         x=alt.X("state:N", sort="-y", title=None), y=alt.Y("n:Q", title="Postings"))
         .properties(height=260, title="Top states"), width="stretch")
 
+    # Figure 8: US map, computed live from the database (same rules as the paper); follows the Role filter
+    import paper_charts as pc
+    PD = paper_data(DB.stat().st_mtime)
+    st.altair_chart(pc.fig_state_map(PD["geo"], PD["labels"], jobs,
+                                     "Data Scientist + Data Analyst" if role == "Both" else role), width="stretch")
+    st.caption("Figure 8: Choropleth map of postings by state. Hover over a state for its count.")
+
 # ------------------------------------------------------------------ data quality
 with tab_dq:
     dq = data["dq"]
@@ -239,3 +336,78 @@ with tab_dq:
         y=alt.Y("metric:N", sort="-x", title=None, axis=alt.Axis(labelLimit=400)),
         tooltip=["metric", "value", "pct", "note"]).properties(height=180), width="stretch")
     st.dataframe(dq.drop(columns="computed_at"), width="stretch", hide_index=True)
+
+
+# ------------------------------------------------------------------ the paper's figures (interactive)
+# Same calculations as src/analysis_charts.py (see src/paper_charts.py); both roles, as in the paper.
+import paper_charts as pc  # noqa: E402
+PD = paper_data(DB.stat().st_mtime)
+PAPER_NOTE = ("Paper figure, computed live from data/jobs.db with the paper's formulas (both roles; the Role "
+              "filter does not apply). Hover for values.")
+
+with tab_skills:
+    st.divider()
+    st.subheader("Paper: skill demand (Section 2.2.3)")
+    st.caption(PAPER_NOTE)
+    st.altair_chart(pc.fig_skills(PD["skills_weekly"], PD["skills_verdict"]))
+    st.caption("Figure 3: Weekly skill demand with 95% intervals and trend tests")
+    t6 = PD["skill_trends"].head(14).rename(columns={
+        "skill": "Skill", "share_%": "All %", "share_DS_%": "DS %", "share_DA_%": "DA %",
+        "odds_ratio_per_30d": "Odds/30 days", "p_value": "p", "p_adj_BH": "p (BH)"})
+    st.markdown("**Table 6: Skill demand by role and trend test (top 14 skills)**")
+    st.dataframe(t6, hide_index=True, width="stretch")
+    h1, h2 = st.columns(2)
+    h1.altair_chart(pc.fig_heat_week(PD["heat_week"], PD["heat_week_order"], PD["heat_week_cols"]), width="stretch")
+    h1.caption("Figure 4: Heat map of the top 20 skills by week")
+    h2.altair_chart(pc.fig_lift(PD["lift"], PD["lift_order"]), width="stretch")
+    h2.caption("Figure 5: Skill co-occurrence heat map (lift)")
+
+with tab_sal:
+    st.divider()
+    st.subheader("Paper: salary (Section 2.2.3)")
+    st.caption(PAPER_NOTE)
+    st.altair_chart(pc.fig_eda(PD["eda_salary"], PD["eda_seniority"], PD["eda_missing"]))
+    st.caption("Figure 1: Salary, seniority and missing-value distributions")
+    st.altair_chart(pc.fig_salary(PD["salary_weekly"]), width="stretch")
+    st.caption("Figure 6: Weekly median salary by role with 95% bootstrap intervals")
+
+with tab_work:
+    st.divider()
+    st.subheader("Paper: work type and location (Section 2.2.3)")
+    st.caption(PAPER_NOTE)
+    st.altair_chart(pc.fig_worktype(PD["worktype_weekly"]), width="stretch")
+    st.caption("Figure 7: Weekly share of onsite, hybrid and remote postings")
+    st.altair_chart(pc.fig_cities(PD["geo"], PD["cities"], len(jobs_all), PD["cities_meta"]), width="stretch")
+    st.caption("Figure 9: Bubble map of postings by city")
+    st.altair_chart(pc.fig_worktype_state(PD["worktype_state"], PD["worktype_state_order"]), width="stretch")
+    st.caption("Figure 10: Onsite, hybrid and remote postings by state (top 12 states)")
+    st.altair_chart(pc.fig_flex_map(PD["geo"], PD["labels"], PD["flex"]), width="stretch")
+    st.caption("Figure 11: Share of remote or hybrid postings by state")
+
+with tab_dq:
+    st.divider()
+    st.subheader("Paper: Table 5, data cleaning and quality funnel")
+    dqi = data["dq"].set_index("metric")
+
+    def dqv(metric):
+        return dqi.loc[metric, "value"], dqi.loc[metric, "pct"]
+
+    rows = [("Raw records", dqv("Job records in raw files")[0], None, ""),
+            ("Old-format test records removed", *dqv("Old-format test records (no job_id)"), "% of raw"),
+            ("Same job, same day (re-run) removed", *dqv("Same job collected again on the same day"), "% of raw"),
+            ("Same job, later day (kept as sighting)", *dqv("Same job collected again on a later day"), "% of raw"),
+            ("Reposts (same title+company+location)",
+             *dqv("Reposted job (same title, company, location; new job_id)"), "% of raw"),
+            ("Unique clean jobs", *dqv("Unique jobs after cleaning"), "% of raw"),
+            ("No salary posted", *dqv("No salary posted"), "% of clean; left empty, not guessed"),
+            ("Salary outliers (IQR, per role)", *dqv("Salary outliers (IQR rule, per role)"),
+             "%; excluded from salary statistics"),
+            ("H-1B sponsorship not mentioned", *dqv("H-1B sponsorship not mentioned"), "%"),
+            ("Citizenship or clearance required", *dqv("Citizenship or clearance required: yes"), "%"),
+            ("Degree requirement not stated", *dqv("Degree requirement not stated"), "%"),
+            ("Years of experience not stated", *dqv("Years of experience not stated"), "%"),
+            ("State not readable", *dqv("State could not be read from location"), "% (plus 32 fully remote)")]
+    t5 = pd.DataFrame([{"Check": c, "Count": int(v),
+                        "Note": (f"{p:.1f}{n}" if p is not None and pd.notna(p) else n)} for c, v, p, n in rows])
+    st.dataframe(t5, hide_index=True, width="stretch")
+
